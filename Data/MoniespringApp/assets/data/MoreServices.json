@@ -1,0 +1,41 @@
+{
+  "Airtime": [
+    {
+      "id": "airtime-1",
+      "title": "Auto Recharge",
+      "description": "Set it once, stay connected always",
+      "icon": "AutoRechargreic",
+      "route": "ScheduleTopUp"
+    },
+    {
+      "id": "airtime-2",
+      "title": "USSD Enquiry",
+      "description": "Check phone balance and more",
+      "icon": "UssdIc",
+      "route": "UssdCodes"
+    },
+    {
+      "id": "airtime-3",
+      "title": "Recharge2Cash",
+      "description": "Sell airtime to get cash",
+      "icon": "RechargeCashIc",
+      "route": "RechargeToCash"
+    }
+  ],
+  "Data": [
+    {
+      "id": "data-1",
+      "title": "Betting",
+      "description": "Fund your betting wallet",
+      "icon": "FootballIc",
+      "route": "DataBalance"
+    },
+    {
+      "id": "data-2",
+      "title": "TV Subscription",
+      "description": "Renew your cable on time",
+      "icon": "TvIC",
+      "route": "DataBalance"
+    }
+  ]
+}

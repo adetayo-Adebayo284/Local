@@ -1,0 +1,152 @@
+[
+  {
+    "page": 1,
+    "items": [
+      {
+        "id": 1,
+        "label": "Airtime",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c18f40020bd1b3681/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Airtime"
+      },
+      {
+        "id": 2,
+        "label": "Data",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1ad1003e757ac6ed/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Data"
+      },
+      {
+        "id": 3,
+        "label": "Tv",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1a010023a7134e69/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "TestingScreen"
+      },
+      {
+        "id": 4,
+        "label": "Electricity",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1d500028791bf22f/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Electricity"
+      },
+      {
+        "id": 5,
+        "label": "Betting",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1b5c000047332102/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Betting"
+      },
+
+      {
+        "id": 6,
+        "label": "Loan",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1c6d002decd776d5/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Loan"
+      },
+      {
+        "id": 7,
+        "label": "Invite",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1b67001809537dc9/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Invite"
+      },
+      {
+        "id": 8,
+        "label": "More",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/687e382200294f8bb669/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "HomeMore"
+      }
+    ]
+  },
+  {
+    "More": 2,
+    "items": [
+      {
+        "id": 9,
+        "label": "Airtime",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c18f40020bd1b3681/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Airtime",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 10,
+        "label": "Data",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1ad1003e757ac6ed/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Data",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 11,
+        "label": "Tv",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1a010023a7134e69/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "TestingScreen",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 12,
+        "label": "Electricity",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1d500028791bf22f/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Electricity",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 13,
+        "label": "Betting",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1b5c000047332102/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Betting",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 14,
+        "label": "Waec",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/687dc4250011c81f5b04/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Waec",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 15,
+        "label": "Waec",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/687dc4250011c81f5b04/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Waec",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 16,
+        "label": "Waec",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/687dc4250011c81f5b04/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Waec",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 17,
+        "label": "Find Job",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/68007023002b8689de35/view?project=67ffd77c0006f3f6290a",
+        "screen": "FindJob",
+        "categories": ["Finance"]
+      },
+
+      {
+        "id": 18,
+        "label": "Tag",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/687dc5f10001ac6077fe/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Tag",
+        "categories": ["Reward"]
+      },
+      {
+        "id": 19,
+        "label": "Set Airtime",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/680070d100008a85ce7d/view?project=67ffd77c0006f3f6290a",
+        "screen": "Schedule",
+        "categories": ["Bills Payment"]
+      },
+      {
+        "id": 20,
+        "label": "Send SMS",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/6800716e001df40144b2/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "SendSMS"
+      },
+      {
+        "id": 21,
+        "label": "Gift Card",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/687dc6260026a17e5f6b/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "GiftCard",
+        "categories": ["Bills Payment"]
+      }
+    ]
+  }
+]

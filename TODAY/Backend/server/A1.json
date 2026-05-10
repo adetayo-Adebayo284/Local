@@ -1,0 +1,803 @@
+[
+    {
+        "processed_signature": "match_6984f746eaa0c9.68740529",
+        "league": "Football",
+        "match_fixture": {
+            "date": "2026-02-03 15:00:00",
+            "home_team": "Coventry Sphinx",
+            "away_team": "Wellingborough Town",
+            "league_name": "English Northern Premier League Division One Midlands",
+            "league_id": "5326",
+            "season": "2025-2026",
+            "status": "Not Started",
+            "venue": {
+                "name": "Sphinx Drive",
+                "home_team_advantage": true,
+                "pitch_type": "grass"
+            },
+            "home_last_10_results": [
+                {
+                    "date": "2026-01-24",
+                    "opponent": "Loughborough Students",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 1,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-10-26",
+                    "opponent": "Coventry Sphinx Women",
+                    "venue": "AWAY",
+                    "team_score": 6,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-04-26",
+                    "opponent": "Anstey Nomads",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 1,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-04-05",
+                    "opponent": "Hinckley Leicester Road",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-03-22",
+                    "opponent": "Loughborough Students",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 2,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-03-18",
+                    "opponent": "Grantham Town",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 1,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-03-08",
+                    "opponent": "Rugby Town",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 2,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-03-01",
+                    "opponent": "Coleshill Town",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 2,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-02-25",
+                    "opponent": "Sutton Coldfield Town",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 2,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-02-01",
+                    "opponent": "AFC Rushden and  Diamonds",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 2,
+                    "result": "L"
+                }
+            ],
+            "away_last_10_results": [
+                {
+                    "date": "2026-01-31",
+                    "opponent": "Carlton Town",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2026-01-24",
+                    "opponent": "Belper Town",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 3,
+                    "result": "L"
+                },
+                {
+                    "date": "2026-01-01",
+                    "opponent": "St Neots Town",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 1,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-12-20",
+                    "opponent": "Loughborough Students",
+                    "venue": "HOME",
+                    "team_score": 4,
+                    "opp_score": 1,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-12-06",
+                    "opponent": "Boldmere St Michaels",
+                    "venue": "HOME",
+                    "team_score": 3,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-04-26",
+                    "opponent": "Shepshed Dynamo",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 1,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-04-19",
+                    "opponent": "Sutton Coldfield Town",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 1,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-03-29",
+                    "opponent": "AFC Rushden and  Diamonds",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-03-01",
+                    "opponent": "Hinckley Leicester Road",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 3,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-02-08",
+                    "opponent": "Coventry Sphinx",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 2,
+                    "result": "D"
+                }
+            ],
+            "home_goals_scored_avg": 1.1,
+            "home_goals_conceded_avg": 1.55,
+            "away_goals_scored_avg": 1.29,
+            "away_goals_conceded_avg": 1.21,
+            "home_home_win_rate": 20,
+            "away_away_win_rate": 0,
+            "last_10_h2h_results": [
+                {
+                    "date": "2025-09-16",
+                    "home_team": "Wellingborough Town",
+                    "away_team": "Coventry Sphinx",
+                    "home_score": 0,
+                    "away_score": 1,
+                    "league": "English Northern Premier League Division One Midlands",
+                    "season": "2025-2026"
+                },
+                {
+                    "date": "2025-02-08",
+                    "home_team": "Wellingborough Town",
+                    "away_team": "Coventry Sphinx",
+                    "home_score": 2,
+                    "away_score": 2,
+                    "league": "English Northern Premier League Division One Midlands",
+                    "season": "2024-2025"
+                },
+                {
+                    "date": "2024-10-22",
+                    "home_team": "Coventry Sphinx",
+                    "away_team": "Wellingborough Town",
+                    "home_score": 2,
+                    "away_score": 2,
+                    "league": "English Northern Premier League Division One Midlands",
+                    "season": "2024-2025"
+                }
+            ],
+            "home_recent_form": {
+                "last_5_matches": [
+                    "W",
+                    "D",
+                    "L",
+                    "D",
+                    "W"
+                ],
+                "goals_scored": [
+                    2,
+                    1,
+                    0,
+                    2,
+                    2
+                ],
+                "goals_conceded": [
+                    1,
+                    1,
+                    1,
+                    2,
+                    1
+                ]
+            },
+            "away_recent_form": {
+                "last_5_matches": [
+                    "W",
+                    "L",
+                    "D",
+                    "W",
+                    "W"
+                ],
+                "goals_scored": [
+                    1,
+                    1,
+                    1,
+                    4,
+                    3
+                ],
+                "goals_conceded": [
+                    0,
+                    3,
+                    1,
+                    1,
+                    0
+                ]
+            },
+            "home_home_stats": {
+                "wins": 4,
+                "draws": 6,
+                "losses": 10,
+                "goals_scored_avg": 1.1,
+                "goals_conceded_avg": 1.55
+            },
+            "away_away_stats": {
+                "wins": 6,
+                "draws": 4,
+                "losses": 4,
+                "goals_scored_avg": 1.29,
+                "goals_conceded_avg": 1.21
+            }
+        }
+    },
+    {
+        "processed_signature": "match_6984f794ec6fe8.71709371",
+        "league": "Football",
+        "match_fixture": {
+            "date": "2026-02-03 19:45:00",
+            "home_team": "Quorn",
+            "away_team": "Stamford",
+            "league_name": "English Southern Premier League Central Division",
+            "league_id": "5324",
+            "season": "2025-2026",
+            "status": "Match Finished",
+            "venue": {
+                "name": "Farley Way Stadium",
+                "home_team_advantage": true,
+                "pitch_type": "grass"
+            },
+            "home_last_10_results": [
+                {
+                    "date": "2026-01-31",
+                    "opponent": "Alvechurch",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-10-04",
+                    "opponent": "Corby Town",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 2,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-09-13",
+                    "opponent": "Kettering Town",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 1,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-08-30",
+                    "opponent": "Sherwood Colliery",
+                    "venue": "HOME",
+                    "team_score": 8,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-04-26",
+                    "opponent": "Lye Town",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-04-19",
+                    "opponent": "Racing Club Warwick",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-04-05",
+                    "opponent": "Rugby Town",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 1,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-03-22",
+                    "opponent": "Wellingborough Town",
+                    "venue": "HOME",
+                    "team_score": 3,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-02-22",
+                    "opponent": "Bedworth United",
+                    "venue": "HOME",
+                    "team_score": 6,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-02-15",
+                    "opponent": "Coleshill Town",
+                    "venue": "HOME",
+                    "team_score": 3,
+                    "opp_score": 0,
+                    "result": "W"
+                }
+            ],
+            "away_last_10_results": [
+                {
+                    "date": "2026-01-31",
+                    "opponent": "Bromsgrove Sporting",
+                    "venue": "HOME",
+                    "team_score": 2,
+                    "opp_score": 2,
+                    "result": "D"
+                },
+                {
+                    "date": "2026-01-24",
+                    "opponent": "Needham Market",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-08-30",
+                    "opponent": "Coventry Sphinx",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-08-25",
+                    "opponent": "Spalding United",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 3,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-04-26",
+                    "opponent": "Stamford AFC",
+                    "venue": "AWAY",
+                    "team_score": 2,
+                    "opp_score": 2,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-04-19",
+                    "opponent": "Stamford AFC",
+                    "venue": "AWAY",
+                    "team_score": 0,
+                    "opp_score": 2,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-04-05",
+                    "opponent": "Stamford AFC",
+                    "venue": "AWAY",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-03-29",
+                    "opponent": "Stamford AFC",
+                    "venue": "AWAY",
+                    "team_score": 1,
+                    "opp_score": 1,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-03-15",
+                    "opponent": "Stamford AFC",
+                    "venue": "AWAY",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-03-04",
+                    "opponent": "Stamford AFC",
+                    "venue": "AWAY",
+                    "team_score": 0,
+                    "opp_score": 2,
+                    "result": "L"
+                }
+            ],
+            "home_goals_scored_avg": 2.88,
+            "home_goals_conceded_avg": 0.75,
+            "away_goals_scored_avg": 1,
+            "away_goals_conceded_avg": 1.25,
+            "home_home_win_rate": 70.83,
+            "away_away_win_rate": 0,
+            "last_10_h2h_results": [
+                {
+                    "date": "2026-02-03",
+                    "home_team": "Quorn",
+                    "away_team": "Stamford",
+                    "home_score": 2,
+                    "away_score": 0,
+                    "league": "English Southern Premier League Central Division",
+                    "season": "2025-2026"
+                }
+            ],
+            "home_recent_form": {
+                "last_5_matches": [
+                    "L",
+                    "D",
+                    "W",
+                    "W",
+                    "W"
+                ],
+                "goals_scored": [
+                    0,
+                    2,
+                    2,
+                    8,
+                    1
+                ],
+                "goals_conceded": [
+                    1,
+                    2,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "away_recent_form": {
+                "last_5_matches": [
+                    "D",
+                    "W",
+                    "W",
+                    "L"
+                ],
+                "goals_scored": [
+                    2,
+                    1,
+                    1,
+                    0
+                ],
+                "goals_conceded": [
+                    2,
+                    0,
+                    0,
+                    3
+                ]
+            },
+            "home_home_stats": {
+                "wins": 17,
+                "draws": 4,
+                "losses": 3,
+                "goals_scored_avg": 2.88,
+                "goals_conceded_avg": 0.75
+            },
+            "away_away_stats": {
+                "wins": 2,
+                "draws": 1,
+                "losses": 1,
+                "goals_scored_avg": 1,
+                "goals_conceded_avg": 1.25
+            }
+        }
+    },
+    {
+        "processed_signature": "match_6984f801b06ed4.50368201",
+        "league": "Football",
+        "match_fixture": {
+            "date": "2026-02-03 12:00:00",
+            "home_team": "Etoile de Kivu",
+            "away_team": "OC Renaissance du Congo",
+            "league_name": "DR Congo Ligue 1",
+            "league_id": "4955",
+            "season": "2025-2026",
+            "status": "Match Postponed",
+            "venue": {
+                "name": "Stade de la Concorde",
+                "home_team_advantage": true,
+                "pitch_type": "grass"
+            },
+            "home_last_10_results": [
+                {
+                    "date": "2026-01-28",
+                    "opponent": "New Jak",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                },
+                {
+                    "date": "2026-01-11",
+                    "opponent": "Vita Club",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 3,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-11-19",
+                    "opponent": "Bukavu Dawa",
+                    "venue": "HOME",
+                    "team_score": 3,
+                    "opp_score": 1,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-11-15",
+                    "opponent": "AC Rangers",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 1,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-11-12",
+                    "opponent": "Dauphins Noirs",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 3,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-03-14",
+                    "opponent": "AC Rangers",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2024-12-28",
+                    "opponent": "DCMP Imana",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2024-12-01",
+                    "opponent": "JS Kinshasa",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2024-11-23",
+                    "opponent": "New Jak",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2024-11-03",
+                    "opponent": "Bukavu Dawa",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                }
+            ],
+            "away_last_10_results": [
+                {
+                    "date": "2026-01-28",
+                    "opponent": "Bukavu Dawa",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 0,
+                    "result": "D"
+                },
+                {
+                    "date": "2026-01-14",
+                    "opponent": "Dauphins Noirs",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-12-24",
+                    "opponent": "Anges Verts",
+                    "venue": "HOME",
+                    "team_score": 1,
+                    "opp_score": 3,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-12-12",
+                    "opponent": "Maniema Union",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-12-07",
+                    "opponent": "AC Rangers",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 1,
+                    "result": "L"
+                },
+                {
+                    "date": "2025-12-01",
+                    "opponent": "C\u00e9leste",
+                    "venue": "HOME",
+                    "team_score": 0,
+                    "opp_score": 0,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-04-13",
+                    "opponent": "Renaissance du Congo",
+                    "venue": "AWAY",
+                    "team_score": 1,
+                    "opp_score": 1,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-04-02",
+                    "opponent": "Renaissance du Congo",
+                    "venue": "AWAY",
+                    "team_score": 0,
+                    "opp_score": 0,
+                    "result": "D"
+                },
+                {
+                    "date": "2025-03-29",
+                    "opponent": "Renaissance du Congo",
+                    "venue": "AWAY",
+                    "team_score": 2,
+                    "opp_score": 0,
+                    "result": "W"
+                },
+                {
+                    "date": "2025-03-02",
+                    "opponent": "Renaissance du Congo",
+                    "venue": "AWAY",
+                    "team_score": 3,
+                    "opp_score": 1,
+                    "result": "W"
+                }
+            ],
+            "home_goals_scored_avg": 1,
+            "home_goals_conceded_avg": 1.11,
+            "away_goals_scored_avg": 0.5,
+            "away_goals_conceded_avg": 1.38,
+            "home_home_win_rate": 50,
+            "away_away_win_rate": 0,
+            "last_10_h2h_results": [
+                {
+                    "date": "2025-11-07",
+                    "home_team": "OC Renaissance du Congo",
+                    "away_team": "Etoile de Kivu",
+                    "home_score": 0,
+                    "away_score": 1,
+                    "league": "DR Congo Ligue 1",
+                    "season": "2025-2026"
+                },
+                {
+                    "date": "2024-12-11",
+                    "home_team": "Renaissance du Congo",
+                    "away_team": "Etoile de Kivu",
+                    "home_score": 1,
+                    "away_score": 1,
+                    "league": "DR Congo Ligue 1",
+                    "season": "2024-2025"
+                }
+            ],
+            "home_recent_form": {
+                "last_5_matches": [
+                    "L",
+                    "L",
+                    "W",
+                    "D",
+                    "L"
+                ],
+                "goals_scored": [
+                    0,
+                    0,
+                    3,
+                    1,
+                    0
+                ],
+                "goals_conceded": [
+                    1,
+                    3,
+                    1,
+                    1,
+                    3
+                ]
+            },
+            "away_recent_form": {
+                "last_5_matches": [
+                    "D",
+                    "W",
+                    "L",
+                    "L",
+                    "L"
+                ],
+                "goals_scored": [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ],
+                "goals_conceded": [
+                    0,
+                    0,
+                    3,
+                    1,
+                    1
+                ]
+            },
+            "home_home_stats": {
+                "wins": 9,
+                "draws": 1,
+                "losses": 8,
+                "goals_scored_avg": 1,
+                "goals_conceded_avg": 1.11
+            },
+            "away_away_stats": {
+                "wins": 1,
+                "draws": 3,
+                "losses": 4,
+                "goals_scored_avg": 0.5,
+                "goals_conceded_avg": 1.38
+            }
+        }
+    }
+]

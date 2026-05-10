@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eagle Predict - Sports Prediction Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        /* Background & font */
+        body {
+            background: linear-gradient(135deg, #0a1f44, #021d3a);
+            color: #e0e6f1;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: #ffd700 !important;
+        }
+
+        /* Header */
+        .header-section {
+            text-align: center;
+            padding: 3rem 1rem 1rem;
+        }
+
+        .header-section h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: #ffd700;
+            margin-bottom: 0.5rem;
+        }
+
+        .header-section p {
+            font-size: 1.2rem;
+            color: #cfd8e6;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        /* Controls panel */
+        .controls {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 1.8rem 1.5rem 2rem;
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.15);
+            color: #fff;
+        }
+
+        .controls h5 {
+            font-weight: 700;
+            color: #ffd700;
+            margin-bottom: 0.8rem;
+        }
+
+        .btn-odds,
+        .btn-sport {
+            border-radius: 50px;
+            font-weight: 600;
+            color: #222;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .btn-odds {
+            background: #ffd700;
+            border: none;
+            margin: 0 5px 10px 0;
+            padding: 0.4rem 1rem;
+            font-size: 1rem;
+        }
+
+        .btn-odds.active,
+        .btn-sport.active {
+            background: #ffc107;
+            box-shadow: 0 0 8px #ffc107;
+            color: #1a1a1a;
+        }
+
+        .btn-sport {
+            background: #1f2e4a;
+            border: 2px solid #ffd700;
+            margin: 0 8px 12px 0;
+            padding: 0.5rem 1.4rem;
+            font-size: 1rem;
+            color: #ffd700;
+            min-width: 110px;
+        }
+
+        .btn-sport:hover {
+            background: #ffc107;
+            color: #1a1a1a;
+            box-shadow: 0 0 10px #ffc107;
+        }
+
+        .risk-options label {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1rem;
+            user-select: none;
+        }
+
+        .risk-options input[type="radio"] {
+            margin-right: 8px;
+            cursor: pointer;
+        }
+
+        /* Generate button */
+        #generateBtn {
+            margin-top: 1.5rem;
+            background: #ffd700;
+            border-radius: 50px;
+            font-weight: 700;
+            color: #222;
+            font-size: 1.2rem;
+            padding: 0.7rem 2rem;
+            border: none;
+            width: 100%;
+            box-shadow: 0 0 12px #ffc107;
+            transition: background-color 0.3s ease;
+        }
+
+        #generateBtn:hover {
+            background-color: #ffc107;
+            color: #111;
+        }
+
+        /* Prediction cards */
+        .prediction-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.15);
+            padding: 1.8rem 1.5rem 2rem;
+            transition: transform 0.3s ease;
+            color: #fefefe;
+        }
+
+        .prediction-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 35px rgba(255, 215, 0, 0.4);
+        }
+
+        .match-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .team {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            min-width: 110px;
+        }
+
+        .team-logo {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 8px;
+            border: 2px solid #ffd700;
+            background: #0a1f44;
+        }
+
+        .team-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #ffd700;
+            text-shadow: 0 0 5px #ffd700;
+            white-space: nowrap;
+        }
+
+        .match-score {
+            font-weight: 700;
+            font-size: 1.7rem;
+            color: #fff;
+            background: #1f2e4a;
+            padding: 0.2rem 1rem;
+            border-radius: 12px;
+            min-width: 70px;
+            text-align: center;
+            box-shadow: 0 0 10px #ffd700;
+        }
+
+        .match-info {
+            font-size: 0.9rem;
+            color: #bbb;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .prediction-details {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffe066;
+            margin-bottom: 0.6rem;
+            text-align: center;
+        }
+
+        .confidence-badge {
+            display: inline-block;
+            background-color: #ffc107;
+            color: #1a1a1a;
+            font-weight: 700;
+            padding: 0.3rem 0.9rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            text-align: center;
+            width: fit-content;
+            margin: 0 auto;
+            box-shadow: 0 0 8px #ffc107;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: auto;
+            background: rgba(0, 0, 0, 0.7);
+            color: #999;
+            text-align: center;
+            padding: 1rem 0;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .team-name {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .match-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .match-score {
+                min-width: auto;
+                padding: 0.3rem 0.8rem;
+            }
+
+            .btn-sport {
+                min-width: auto;
+                font-size: 0.9rem;
+                padding: 0.4rem 1rem;
+            }
+
+            .btn-odds {
+                font-size: 0.9rem;
+                padding: 0.3rem 0.7rem;
+            }
+        }
+        
+
+
+1f2e4a 
+
+rgba(255, 255, 255, 0.08)
+
+
+        
+/* * Match Card Styles I KEEP THIS FOR FUTURE
+ * This section styles the match cards displayed in the predictions area.
+ * It includes hover effects, layout adjustments, and responsive design.
+ */
+
+/* small top-right container */
+/* Ensuring the prediction carousel stays at the top of the page */
+.right-ads.prediction-carousel {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 14px;
+    padding: 0.8rem;
+    color: #fff;
+    width: 320px;
+    max-width: 100%;
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.12);
+    position: sticky;
+    top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    height: fit-content;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Center the "Prediction of the Day" */
+/* Prediction header for carousel */
+.prediction-header {
+    font-size: 1.1rem;
+    color: #ffd700;
+    font-weight: 600;
+    margin-top: -0.3rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+
+
+
+
+
+
+
+/* Style for the toggle button on mobile */
+@media (max-width: 768px) {
+    .prediction-carousel {
+        
+        display: none;
+    }
+    #toggle-side {
+        position: fixed;
+        bottom: 80px;
+        /* Adjusted based on the bottom navbar */
+        right: 20px;
+        /* Adjusted for better visibility */
+        cursor: pointer;
+        z-index: 10000 !important;
+        /* Ensure it stays on top of other elements */
+        background: rgba(0, 0, 0, 0.7);
+        /* Semi-transparent background */
+        color: #ffd700;
+        /* Gold color for the icon */
+        padding: 10px 15px;
+        border-radius: 50px;
+        /* Round button */
+        font-size: 1.5rem;
+        /* Icon size */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        /* Shadow effect */
+        transition: background-color 0.3s ease, transform 0.2s ease;
+        /* Smooth transitions */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        /* Width of the circular button */
+        height: 50px;
+        /* Height of the circular button */
+        text-align: center;
+        /* Center text inside button */
+    }
+
+    /* Style for the icon inside the toggle button */
+    #toggle-side i {
+        font-size: 1.5rem;
+        /* Increase icon size */
+    }
+    #toggle-side:hover {
+        background: rgba(0, 0, 0, 0.85);
+        /* Darker background on hover */
+        transform: scale(1.05);
+        /* Slightly enlarge on hover */
+    }
+}
+
+.prediction-header span {
+    display: inline-block;
+}
+
+/* Add the world icon to the prediction header */
+.prediction-header .icon {
+    font-size: 1.5rem;
+    /* Increase icon size */
+    color: #ffd700;
+    /* Matching the color */
+}
+
+/* viewport contains the track and hides overflow */
+.carousel-viewport {
+    overflow: hidden;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.02);
+    flex: 1 1 auto;
+}
+
+/* track that will slide horizontally */
+.carousel-track {
+    display: flex;
+    height: 100%;
+    transition: transform 480ms cubic-bezier(.22, .9, .31, 1);
+    will-change: transform;
+}
+
+/* each slide */
+.slide {
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+/* header line with league + time */
+.slide .match-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: #e8e8e8;
+    gap: 0.5rem;
+}
+
+/* teams row */
+.slide .teams {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem;
+}
+
+/* team block (image above, name below) */
+.slide .team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    text-align: center;
+    color: #ffd;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.slide .team img {
+    width: 54px;
+    height: 54px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #06203a;
+    border: none;
+    /* Removed the border */
+}
+
+/* vs & countdown */
+.slide .vs-block {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    color: #fff;
+}
+
+.slide .vs-text {
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 1.05rem;
+}
+
+.slide .countdown {
+    font-size: 0.8rem;
+    color: #ffd700;
+}
+
+/* extras row (odds, prediction, metric) */
+.slide .extra-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 0.82rem;
+    color: #e6e6e6;
+    margin-top: 0.3rem;
+    background: rgba(255, 255, 255, 0.06);
+    /* Faint background */
+    border-radius: 8px;
+    /* Rounded corners */
+    padding: 0.5rem;
+}
+
+/* Align time with odds */
+.slide .extra-info .odds,
+.slide .extra-info .date-info {
+    text-align: right;
+    /* Align text to the right */
+}
+
+/* button styles */
+.prediction-footer .btn {
+    width: 100%;
+    /* Full width button */
+    background: transparent;
+    border: 2px solid #ffd700;
+    /* Border background */
+    color: #ffd700;
+    padding: 12px 0;
+    border-radius: 8px;
+    /* Rounded corners */
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+    flex: 0 0 auto;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.prediction-footer .btn:hover {
+    background: #ffc107;
+    color: #1a1a1a;
+    font-weight: 700;
+    box-shadow: 0 0 10px #ffc107;
+    /* Slight background color on hover */
+}
+
+
+/* small icon next to text */
+.icon {
+    display: inline-flex;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    vertical-align: middle;
+    fill: none;
+    stroke: #ffd700;
+    stroke-width: 1.6;
+}
+
+/* controls */
+.carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding-top: 0.25rem;
+}
+
+.carousel-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    color: #ffd700;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    min-width: 40px;
+}
+
+.carousel-btn:hover {
+    border: #ffc107;
+    color: #fff;
+    box-shadow: 0 0 10px #ffc107;
+}
+
+.carousel-btn.active {
+    border: #ffc107;
+    box-shadow: 0 0 8px #ffc107;
+    color: #fff;
+}
+
+.carousel-dots {
+    display: flex;
+    gap: 6px;
+    flex: 1 1 auto;
+    justify-content: center;
+}
+
+.carousel-dots button {
+    width: 8px;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.carousel-dots button.active {
+    background: #ffd700;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .right-ads.prediction-carousel {
+        height: auto;
+        /* let it expand naturally */
+        width: 100%;
+    }
+
+    .slide .team img {
+        width: 46px;
+        height: 46px;
+    }
+
+    .carousel-btn {
+        padding: 6px 8px;
+    }
+
+    .slide .extra-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.2rem;
+    }
+
+    /* Prediction header font and icon size adjustments for small screens */
+    .prediction-header {
+        font-size: 1rem;
+    }
+
+    .prediction-header .icon {
+        font-size: 1.2rem;
+    }
+}
+
+.slide .team span {
+    font-size: 0.82rem;
+    display: block;
+    margin-top: 6px;
+    color: #ffd;
+}
+
+
+
+/* .modal{
+    background-color: red;
+} */
+
+
+
+
+
+
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Eagle Predict</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Predictions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="header-section">
+        <h1>Accurate Sports Predictions</h1>
+        <p>Choose your sport, odds, risk level, and generate your predicted matches with confidence metrics.</p>
+    </section>
+
+    <div class="container mb-5">
+        <div class="row g-4">
+            <!-- Controls panel -->
+            <div class="col-lg-4">
+                <div class="controls">
+
+                    <h5>Choose Sport</h5>
+                    <div id="sportBtns" class="d-flex flex-wrap mb-4">
+                        <button class="btn btn-sport me-2 mb-2" data-sport="Soccer">Soccer</button>
+                        <button class="btn btn-sport me-2 mb-2" data-sport="Basketball">Basketball</button>
+                        <button class="btn btn-sport me-2 mb-2" data-sport="Hockey">Hockey</button>
+                        <button class="btn btn-sport me-2 mb-2" data-sport="American Football">American
+                            Football</button>
+                        <button class="btn btn-sport me-2 mb-2" data-sport="Table Tennis">Table Tennis</button>
+                        <button class="btn btn-sport me-2 mb-2" data-sport="Horse Race">Horse Race</button>
+                    </div>
+
+                    <h5>Choose Odds</h5>
+                    <div id="oddsBtns" class="d-flex flex-wrap mb-4">
+                        <button class="btn btn-odds me-2 mb-2" data-odd="2">2 odds</button>
+                        <button class="btn btn-odds me-2 mb-2" data-odd="5">5 odds</button>
+                        <button class="btn btn-odds me-2 mb-2" data-odd="10">10 odds</button>
+                        <button class="btn btn-odds me-2 mb-2" data-odd="20">20 odds</button>
+                        <button class="btn btn-odds me-2 mb-2" data-odd="50">50 odds</button>
+                        <button class="btn btn-odds me-2 mb-2" data-odd="100">100 odds</button>
+                        <button class="btn btn-odds me-2 mb-2" data-odd="1000">1000 odds</button>
+                    </div>
+
+                    <h5>Limit Risk</h5>
+                    <div class="risk-options mb-4">
+                        <div>
+                            <input type="radio" id="riskLow" name="risk" value="Low risk" />
+                            <label for="riskLow">Low risk</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="riskVeryLow" name="risk" value="Very low risk" />
+                            <label for="riskVeryLow">Very low risk</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="riskLeast" name="risk" value="Least risk" />
+                            <label for="riskLeast">Least risk</label>
+                        </div>
+                    </div>
+
+                    <button id="generateBtn">Generate Matches</button>
+                </div>
+            </div>
+
+            <!-- Predictions list -->
+            <div class="col-lg-8" id="predictionsList">
+                <!-- Dynamically generated predictions will appear here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Eagle Predict. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Sample data for predicted matches per sport and odds - normally from API
+        const sampleMatches = {
+            Soccer: [
+                {
+                    home: "Manchester United",
+                    away: "Chelsea",
+                    league: "Premier League",
+                    time: "2025-08-12 19:45",
+                    score: "1 - 1",
+                    prediction: "BTTS - No",
+                    confidence: 85,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/en/c/c2/Chelsea_FC.svg"
+                },
+                {
+                    home: "Barcelona",
+                    away: "Real Madrid",
+                    league: "La Liga",
+                    time: "2025-08-13 21:00",
+                    score: "3 - 2",
+                    prediction: "Over 2.5 Goals",
+                    confidence: 78,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/en/0/09/FC_Barcelona_%28crest%29.svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/en/f/fc/Real_Madrid_CF.svg"
+                },
+                {
+                    home: "Paris Saint-Germain",
+                    away: "Lyon",
+                    league: "Ligue 1",
+                    time: "2025-08-14 18:30",
+                    score: "2 - 0",
+                    prediction: "Home Win",
+                    confidence: 90,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/en/e/e1/Paris_Saint-Germain_F.C..svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/en/7/7c/Olympique_Lyonnais.svg"
+                }
+            ],
+            Basketball: [
+                {
+                    home: "LA Lakers",
+                    away: "Boston Celtics",
+                    league: "NBA",
+                    time: "2025-08-15 20:00",
+                    score: "102 - 99",
+                    prediction: "Home Win",
+                    confidence: 88,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg"
+                }
+            ],
+            Hockey: [
+                {
+                    home: "Toronto Maple Leafs",
+                    away: "Montreal Canadiens",
+                    league: "NHL",
+                    time: "2025-08-16 19:30",
+                    score: "4 - 3",
+                    prediction: "Away Win",
+                    confidence: 72,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/en/7/7f/Toronto_Maple_Leafs_logo.svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/en/1/12/Montreal_Canadiens_logo.svg"
+                }
+            ],
+            "American Football": [
+                {
+                    home: "Dallas Cowboys",
+                    away: "Green Bay Packers",
+                    league: "NFL",
+                    time: "2025-08-17 18:00",
+                    score: "21 - 17",
+                    prediction: "Home Win",
+                    confidence: 83,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/commons/1/15/Dallas_Cowboys.svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/commons/5/53/Green_Bay_Packers_logo.svg"
+                }
+            ],
+            "Table Tennis": [
+                {
+                    home: "Player A",
+                    away: "Player B",
+                    league: "World TT Championship",
+                    time: "2025-08-18 14:00",
+                    score: "3 - 1",
+                    prediction: "Home Win",
+                    confidence: 76,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/commons/4/45/Table_tennis_pictogram.svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/commons/4/45/Table_tennis_pictogram.svg"
+                }
+            ],
+            "Horse Race": [
+                {
+                    home: "Thunderbolt",
+                    away: "Speed King",
+                    league: "Grand National",
+                    time: "2025-08-19 16:30",
+                    score: "N/A",
+                    prediction: "Winner: Thunderbolt",
+                    confidence: 81,
+                    homeLogo: "https://upload.wikimedia.org/wikipedia/commons/1/19/Horse_silhouette_icon.svg",
+                    awayLogo: "https://upload.wikimedia.org/wikipedia/commons/1/19/Horse_silhouette_icon.svg"
+                }
+            ]
+        };
+
+        // Hold current selected filters
+        let selectedSport = null;
+        let selectedOdds = null;
+        let selectedRisk = null;
+
+        // UI elements
+        const sportBtns = document.querySelectorAll("#sportBtns button");
+        const oddsBtns = document.querySelectorAll("#oddsBtns button");
+        const riskRadios = document.querySelectorAll("input[name='risk']");
+        const generateBtn = document.getElementById("generateBtn");
+        const predictionsList = document.getElementById("predictionsList");
+
+        // Add event listeners for selection buttons
+        sportBtns.forEach(btn =>
+            btn.addEventListener("click", () => {
+                sportBtns.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                selectedSport = btn.dataset.sport;
+            })
+        );
+
+        oddsBtns.forEach(btn =>
+            btn.addEventListener("click", () => {
+                oddsBtns.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                selectedOdds = parseInt(btn.dataset.odd, 10);
+            })
+        );
+
+        riskRadios.forEach(radio =>
+            radio.addEventListener("change", () => {
+                selectedRisk = radio.value;
+            })
+        );
+
+        // Function to generate prediction cards
+        function renderPredictions(matches) {
+            predictionsList.innerHTML = "";
+            if (!matches || matches.length === 0) {
+                predictionsList.innerHTML = `<p class="text-center fs-4 text-warning">No predictions available for the selected filters.</p>`;
+                return;
+            }
+            matches.forEach(match => {
+                const card = document.createElement("div");
+                card.className = "prediction-card mb-4";
+
+                card.innerHTML = `
+          <div class="match-header">
+            <div class="team">
+              <img src="${match.homeLogo}" alt="${match.home}" class="team-logo" />
+              <div class="team-name">${match.home}</div>
+            </div>
+            <div class="match-score">${match.score}</div>
+            <div class="team">
+              <img src="${match.awayLogo}" alt="${match.away}" class="team-logo" />
+              <div class="team-name">${match.away}</div>
+            </div>
+          </div>
+          <div class="match-info">${match.league} • ${match.time}</div>
+          <div class="prediction-details">Prediction: ${match.prediction}</div>
+          <div class="confidence-badge">Confidence: ${match.confidence}%</div>
+        `;
+
+                predictionsList.appendChild(card);
+            });
+        }
+
+        // Function to filter matches by odds and risk (demo logic)
+        function filterMatches(matches, odds, risk) {
+            if (!matches) return [];
+
+            // Filter by odds - demo: show fewer matches for higher odds
+            let filtered = matches.slice(0, Math.max(1, Math.floor(matches.length * (2 / odds))));
+
+            // Filter by risk - demo: low risk => top confident matches; least risk => show all
+            if (risk === "Low risk") {
+                filtered = filtered.filter(m => m.confidence >= 80);
+            } else if (risk === "Very low risk") {
+                filtered = filtered.filter(m => m.confidence >= 70);
+            }
+            // "Least risk" shows everything
+
+            return filtered;
+        }
+
+        generateBtn.addEventListener("click", () => {
+            if (!selectedSport) {
+                alert("Please select a sport.");
+                return;
+            }
+            if (!selectedOdds) {
+                alert("Please select odds.");
+                return;
+            }
+            if (!selectedRisk) {
+                alert("Please select a risk level.");
+                return;
+            }
+
+            let matches = sampleMatches[selectedSport];
+            if (!matches) {
+                predictionsList.innerHTML = `<p class="text-center fs-4 text-warning">No data available for selected sport.</p>`;
+                return;
+            }
+
+            const filteredMatches = filterMatches(matches, selectedOdds, selectedRisk);
+            renderPredictions(filteredMatches);
+        });
+
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

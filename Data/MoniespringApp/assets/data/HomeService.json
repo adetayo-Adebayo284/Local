@@ -1,0 +1,59 @@
+[
+  {
+    "page": 1,
+    "items": [
+      {
+        "id": 1,
+        "label": "Airtime",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c18f40020bd1b3681/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "AirtimeScrn"
+      },
+      {
+        "id": 2,
+        "label": "Data",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1ad1003e757ac6ed/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "MobileData"
+      },
+      {
+        "id": 3,
+        "label": "Tv",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1a010023a7134e69/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "",
+        "disabled": true
+      },
+      {
+        "id": 4,
+        "label": "Electricity",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1d500028791bf22f/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "",
+        "disabled": true
+      },
+      {
+        "id": 5,
+        "label": "Betting",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1b5c000047332102/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "Ref"
+      },
+
+      {
+        "id": 6,
+        "label": "Loan",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1c6d002decd776d5/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "TestingScreen"
+       
+      },
+      {
+        "id": 7,
+        "label": "Refer & Earn",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/684c1b67001809537dc9/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "ReferAndEarnScrn"
+      },
+      {
+        "id": 8,
+        "label": "More",
+        "iconUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/687e382200294f8bb669/view?project=67ffd77c0006f3f6290a&mode=admin",
+        "screen": "HomeMoreScreen"
+      }
+    ]
+  }
+]

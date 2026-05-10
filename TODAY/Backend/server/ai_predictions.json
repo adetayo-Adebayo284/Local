@@ -1,0 +1,30 @@
+{
+    "candidates": [
+        {
+            "content": {
+                "parts": [
+                    {
+                        "text": "[\n    {\n        \"id\": \"match_698398298510c9.58842778\",\n        \"league\": \"Basketball\",\n        \"leagueLogo\": \"\",\n        \"status\": \"Finished\",\n        \"date\": \"2026-02-03 16:30:00\",\n        \"decisionStatus\": \"BLOCKED_STATUS\",\n        \"prediction\": \"No Bet\",\n        \"valueBet\": \"Match status is Finished. Betting is not allowed for completed matches.\",\n        \"confidence\": 0,\n        \"riskLevel\": \"High\",\n        \"expectedGoal\": {\n            \"home\": 0,\n            \"away\": 0\n        }\n    },\n    {\n        \"id\": \"match_698398344490b3.86297786\",\n        \"league\": \"Basketball\",\n        \"leagueLogo\": \"\",\n        \"status\": \"Finished\",\n        \"date\": \"2026-02-03 17:00:00\",\n        \"decisionStatus\": \"BLOCKED_STATUS\",\n        \"prediction\": \"No Bet\",\n        \"valueBet\": \"Match status is Finished. Betting is not allowed for completed matches.\",\n        \"confidence\": 0,\n        \"riskLevel\": \"High\",\n        \"expectedGoal\": {\n            \"home\": 0,\n            \"away\": 0\n        }\n    }\n]"
+                    }
+                ],
+                "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+        }
+    ],
+    "usageMetadata": {
+        "promptTokenCount": 5843,
+        "candidatesTokenCount": 343,
+        "totalTokenCount": 7066,
+        "promptTokensDetails": [
+            {
+                "modality": "TEXT",
+                "tokenCount": 5843
+            }
+        ],
+        "thoughtsTokenCount": 880
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "PpiDaejoOqOCvdIP367FmQQ"
+}

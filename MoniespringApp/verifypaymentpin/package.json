@@ -1,0 +1,10 @@
+{
+  "name": "verifypaymentpin",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "node-appwrite": "^9.0.0"
+  }
+}

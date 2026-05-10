@@ -1,0 +1,34 @@
+[
+  {
+    "nin": "22222222222",
+    "first_name": "TOLUWALOPE",
+    "middle_name": "BAMIDELE",
+    "surname": "OWOLANA",
+    "gender": "Male",
+    "dob": "1990_JULY_13"
+  },
+  {
+    "nin": "11111111111",
+    "first_name": "ABIDEMI",
+    "middle_name": "ISAIH",
+    "surname": "OWOLABI",
+    "gender": "Male",
+    "dob": "1990_JULY_13"
+  },
+  {
+    "nin": "44444444444",
+    "first_name": "MEERCY",
+    "middle_name": "CHRISTOPHER",
+    "surname": "OBIM",
+    "gender": "Female",
+    "dob": "1990_JUNE_03"
+  },
+  {
+    "nin": "33333333333",
+    "first_name": "TITILAYO",
+    "middle_name": "SELIAT",
+    "surname": "OWOLABI",
+    "gender": "Female",
+    "dob": "1968_DEC_13"
+  }
+]

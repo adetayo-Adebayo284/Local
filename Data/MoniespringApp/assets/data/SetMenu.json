@@ -1,0 +1,71 @@
+[
+  {
+    "items": [
+      {
+        "id": "1",
+        "iconComponent": "AutoLogIc",
+        "title": "Login Settings",
+        "screen": "Logmenu"
+      },
+      {
+        "id": "2",
+        "iconComponent": "PayIc",
+        "title": "Payment Settings",
+        "screen": "Paymenu"
+      }
+    ]
+  },
+  {
+    "items": [
+      {
+        "id": "3",
+        "iconComponent": "ThemeIc",
+        "title": "Background Themes",
+        "screen": "ThemeOpt"
+      },
+      {
+        "id": "4",
+        "iconComponent": "NotiffIc",
+        "title": "Notifications",
+        "screen": "SetNotifcations"
+      }
+    ]
+  },
+
+  {
+    "items": [
+      {
+        "id": "7",
+        "iconComponent": "DevIc",
+        "title": "Developer Api",
+        "screen": "DeveloperApi"
+      },
+      {
+        "id": "8",
+        "iconComponent": "AbtIc",
+        "title": "About",
+        "screen": "About"
+      }
+    ]
+  },
+  {
+    "items": [
+      {
+        "id": "9",
+        "iconComponent": "CloseIc",
+        "title": "Close Account",
+        "screen": "CloseAccount"
+      }
+    ]
+  },
+  {
+    "items": [
+      {
+        "id": "10",
+        "iconComponent": "LogOic",
+        "title": "Log Out",
+        "isLogout": true
+      }
+    ]
+  }
+]

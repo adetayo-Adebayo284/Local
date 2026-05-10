@@ -1,0 +1,19 @@
+{
+  "firstSwiperImages": [
+    {
+      "src": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/6803cfac0018759bdb0b/view?project=67ffd77c0006f3f6290a",
+      "alt": "airtime",
+      "screen": "Airtime"
+    },
+    {
+      "src": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/6803ccda0017cfa6e388/view?project=67ffd77c0006f3f6290a",
+      "alt": "spring",
+      "screen": "Airtime"
+    },
+    {
+      "src": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/6803d6260019908d9b9b/view?project=67ffd77c0006f3f6290a",
+      "alt": "spring",
+      "screen": "Betting"
+    }
+  ]
+}

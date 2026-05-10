@@ -1,0 +1,48 @@
+{
+  "Airtime": [
+    {
+      "id": "airtime-1",
+      "title": "Auto Recharge",
+      "description": "Set it once, stay connected always",
+      "icon": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/68896bc50027d1e45c15/view?project=67ffd77c0006f3f6290a&mode=admin",
+      "route": "ScheduleTopUp"
+    },
+    {
+      "id": "airtime-2",
+      "title": "USSD Enquiry",
+      "description": "Check phone balance and more",
+      "icon": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/6848ed1d002f85be47c7/view?project=67ffd77c0006f3f6290a",
+      "route": "UssdCodes"
+    },
+    {
+      "id": "airtime-3",
+      "title": "Recharge2Cash",
+      "description": "Sell airtime to get cash",
+      "icon": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/6848eace001f89a87feb/view?project=67ffd77c0006f3f6290a",
+      "route": "RechargeToCash"
+    }
+  ],
+  "Data": [
+    {
+      "id": "data-1",
+      "title": "Electricity",
+      "description": "Pay your light bills easily",
+      "icon": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/68896c0b00384218da12/view?project=67ffd77c0006f3f6290a&mode=admin",
+      "route": "DataGift"
+    },
+    {
+      "id": "data-2",
+      "title": "Betting",
+      "description": "Fund your betting wallet",
+      "icon": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/68896cb5003e0b61b56a/view?project=67ffd77c0006f3f6290a&mode=admin",
+      "route": "DataBalance"
+    },
+    {
+      "id": "data-3",
+      "title": "TV Subscription",
+      "description": "Renew your cable on time",
+      "icon": "https://fra.cloud.appwrite.io/v1/storage/buckets/67ffd7e40014d931ed0d/files/68896c9500150a1fa8d3/view?project=67ffd77c0006f3f6290a&mode=admin",
+      "route": "DataBalance"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+/* =========================
+   STATS CONTAINER
+========================= */
+.stats-container {
+    padding: 16px;
+    background: var(--color-dark-secondary, #1a1a1a);
+    border-radius: 16px;
+    box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.05),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+        0 0 2px rgba(255, 250, 250, 0.1);
+    position: relative;
+    color: #e5e7eb;
+    /* light-text */
+}
+
+/* Title */
+.stats-container h2 {
+    text-align: center;
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #22c55e;
+    /* accent-green */
+}
+
+/* =========================
+   MOBILE CARD LAYOUT (ALL SCREENS)
+========================= */
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.stats-table thead {
+    display: none !important;
+}
+
+.stats-table tr {
+    display: block !important;
+    background: #0a0a0a;
+    /* dark */
+    margin-bottom: 12px;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.05),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.6);
+}
+
+.stats-table td {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+/* Label */
+.stats-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #9ca3af;
+    /* muted */
+    text-align: left;
+}
+
+/* Values */
+.stats-table td:not(:first-child) {
+    color: #22c55e;
+    /* accent-green */
+    font-weight: 600;
+}
+
+/* Player name emphasis */
+.stats-table td:first-child {
+    color: #e5e7eb;
+    font-weight: 700;
+}
+
+/* =========================
+   TEAM TOGGLE DROPDOWN
+========================= */
+.team-toggle {
+    position: fixed;
+    bottom: 16px;
+    justify-content: center;
+    z-index: 2;
+}
+
+.team-toggle select {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    background: #1a1a1a;
+    /* dark-secondary */
+    color: #e5e7eb;
+    /* light-text */
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.05),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+        0 0 2px rgba(255, 250, 250, 0.1);
+}
+
+.team-toggle select:focus {
+    outline: 2px solid #22c55e;
+    /* accent-green */
+}

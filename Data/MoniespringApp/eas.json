@@ -1,0 +1,21 @@
+{
+  "cli": {
+    "version": ">= 1.0.0"
+  },
+  "build": {
+    "android-apk": {
+      "android": {
+        "buildType": "apk"
+      },
+      "channel": "android-apk"
+    },
+    "production": {
+      "channel": "production",
+      "developmentClient": false,
+      "distribution": "store",
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}

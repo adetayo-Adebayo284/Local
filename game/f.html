@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Matches Accordion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* =====================
+   Header & Date Buttons
+   ===================== */
+.choic-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.choice-header-text {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ffd700;
+    text-transform: uppercase;
+    margin-right: 12px;
+    white-space: nowrap;
+}
+
+.choice-date {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    flex: 1;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+}
+
+.choice-date::-webkit-scrollbar {
+    display: none;
+}
+
+.date-tab {
+    background: #1f2e4a;
+    padding: 0.45rem 1rem;
+    font-size: 0.9rem;
+    color: #ffd700;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    flex: 0 0 auto;
+    white-space: nowrap;
+    position: relative;
+    transition: all 0.2s ease-in-out;
+}
+
+.date-tab.active {
+    background: #ffd700;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.date-tab:hover {
+    background: #ffc107;
+    color: #1a1a1a;
+    box-shadow: 0 0 8px #ffc107;
+    font-weight: 700;
+}
+
+/* Tooltip */
+.tooltip-text {
+    display: none;
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 6px 12px;
+    border-radius: 4px;
+    white-space: nowrap;
+    z-index: 100;
+}
+
+.tooltip-text::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 10px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+}
+
+.date-tab:hover .tooltip-text {
+    display: block;
+}
+
+/* =====================
+   Loader
+   ===================== */
+.loader {
+    color: #ffd700;
+    font-size: 1.2rem;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* =====================
+   Predictions / Accordion
+   ===================== */
+.predictions-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Full-width card wrapper */
+.prediction-card {
+    background: #0a1f2b;
+    border: none; /* remove outer border */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    transition: transform 0.2s ease-in-out;
+    overflow: hidden;
+    padding: 0;
+}
+
+.prediction-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Accordion flush full width */
+.predictions-container .accordion {
+    width: 100%;
+}
+
+/* Accordion item */
+.predictions-container .accordion-item {
+    border: none;
+}
+
+/* Accordion button */
+.predictions-container .accordion-button {
+    background: #1f2e4a;
+    color: #ffd700;
+    font-weight: 700;
+    border-radius: 0; /* full-width look */
+    padding: 12px 16px;
+    box-shadow: 0 0 4px #ffd700 inset;
+    transition: all 0.2s ease-in-out;
+}
+
+.predictions-container .accordion-button:not(.collapsed) {
+    background: #0a1f2b;
+    color: #fff;
+}
+
+/* Remove focus outline */
+.predictions-container .accordion-button:focus {
+    box-shadow: none;
+}
+
+/* Accordion body */
+.predictions-container .accordion-body {
+    background-color: #16213e;
+    color: #ffe066;
+    padding: 12px 16px;
+    border-radius: 0 0 12px 12px;
+}
+
+/* Match header */
+.match-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+/* Team container */
+.team {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+/* Team logo */
+.team-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #0a1f44;
+}
+
+/* Team name */
+.team-name {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #ffd700;
+    text-shadow: 0 0 3px #ffd700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Match score */
+.match-score {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #fff;
+    background: #1f2e4a;
+    padding: 0.15rem 0.6rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 6px #ffd700;
+}
+
+/* Match info */
+.match-info {
+    font-size: 0.85rem;
+    color: #bbb;
+    text-align: center;
+    margin-bottom: 0.8rem;
+}
+
+/* Prediction details */
+.prediction-details {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffe066;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+/* Confidence badge */
+.confidence-badge {
+    display: inline-block;
+    background-color: #ffc107;
+    color: #1a1a1a;
+    font-weight: 700;
+    padding: 0.25rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    text-align: center;
+    width: fit-content;
+    margin: 0 auto 0.8rem;
+    box-shadow: 0 0 6px #ffc107;
+}
+
+/* =====================
+   Responsive
+   ===================== */
+@media (max-width: 768px) {
+    .team-logo { width: 30px; height: 30px; }
+    .team-name { font-size: 0.85rem; }
+    .match-score { font-size: 1.2rem; padding: 0.12rem 0.5rem; }
+    .prediction-details { font-size: 0.85rem; }
+    .confidence-badge { font-size: 0.75rem; padding: 0.2rem 0.7rem; }
+}
+
+
+    </style>
+</head>
+
+<body class="bg-dark text-white">
+
+    <section>
+        <div class="choice">
+            <div class="choice-details-wapper">
+                <div class="choic-header d-flex">
+                    <i class="fa fa-list"></i>
+                    <div class="choice-header-text">SELECTIONS</div>
+                    <div class="choice-date" id="choice-date"></div>
+                </div>
+            </div>
+            <div id="matchList"></div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const choiceDateContainer = document.getElementById("choice-date");
+        const matchListDOM = document.getElementById("matchList");
+
+        const labels = { "-3": "", "-2": "", "-1": "Yesterday", "0": "Today", "1": "Tomorrow", "2": "", "3": "" };
+        const today = new Date();
+
+        // Mock matches database keyed by date (day-month-year)
+        const matchesDB = {
+            "20-8-2025": [
+                { time: "12:00", league: "Eredivisie", homeLogo: "ajax-logo.png", awayLogo: "psv-logo.png", home: "Ajax", away: "PSV", score: "3 - 2", prediction: "Ajax Win", confidence: 88 }
+            ],
+            "21-8-2025": [
+                { time: "15:00", league: "La Liga", homeLogo: "sevilla-logo.png", awayLogo: "valencia-logo.png", home: "Sevilla", away: "Valencia", score: "1 - 0", prediction: "Sevilla Win", confidence: 82 }
+            ],
+            "22-8-2025": [
+                { time: "17:00", league: "Serie A", homeLogo: "napoli-logo.png", awayLogo: "roma-logo.png", home: "Napoli", away: "Roma", score: "2 - 1", prediction: "Napoli Win", confidence: 79 }
+            ],
+            "23-8-2025": [
+                { time: "14:00", league: "Premier League", homeLogo: "arsenal-logo.png", awayLogo: "chelsea-logo.png", home: "Arsenal", away: "Chelsea", score: "2 - 1", prediction: "BTTS - Yes", confidence: 85 },
+                { time: "16:30", league: "Ligue 1", homeLogo: "psg-logo.png", awayLogo: "marseille-logo.png", home: "PSG", away: "Marseille", score: "3 - 0", prediction: "PSG Win", confidence: 90 }
+            ],
+            "24-8-2025": [
+                { time: "18:00", league: "Bundesliga", homeLogo: "bayern-logo.png", awayLogo: "dortmund-logo.png", home: "Bayern Munich", away: "Borussia Dortmund", score: "1 - 1", prediction: "Draw", confidence: 80 },
+                { time: "20:00", league: "Serie A", homeLogo: "juventus-logo.png", awayLogo: "milan-logo.png", home: "Juventus", away: "AC Milan", score: "1 - 2", prediction: "AC Milan Win", confidence: 75 }
+            ],
+            "25-8-2025": [
+                { time: "22:00", league: "La Liga", homeLogo: "barcelona-logo.png", awayLogo: "real-madrid-logo.png", home: "Barcelona", away: "Real Madrid", score: "2 - 2", prediction: "Draw", confidence: 70 }
+            ],
+            "26-8-2025": [
+                { time: "19:00", league: "Premier League", homeLogo: "liverpool-logo.png", awayLogo: "man-city-logo.png", home: "Liverpool", away: "Man City", score: "2 - 3", prediction: "Man City Win", confidence: 77 }
+            ],
+            "27-8-2025": [
+                { time: "21:00", league: "Ligue 1", homeLogo: "lyon-logo.png", awayLogo: "monaco-logo.png", home: "Lyon", away: "Monaco", score: "1 - 1", prediction: "Draw", confidence: 73 }
+            ]
+        };
+
+        // Generate date buttons dynamically (-3 to +3 days)
+        for (let offset = -3; offset <= 3; offset++) {
+            const d = new Date(today);
+            d.setDate(today.getDate() + offset);
+
+            const dayOfWeek = d.toLocaleDateString("default", { weekday: "long" });
+            const formattedDate = `${d.getDate()}-${d.getMonth() + 1}-${d.getFullYear()}`;
+            let label = labels[offset] ? labels[offset] : dayOfWeek;
+
+            const btn = document.createElement("button");
+            btn.className = "date-tab";
+            btn.textContent = label || dayOfWeek;
+
+            const tooltip = document.createElement("span");
+            tooltip.className = "tooltip-text";
+            tooltip.textContent = `${dayOfWeek}, ${formattedDate}`;
+            btn.appendChild(tooltip);
+
+            if (offset === 0) btn.classList.add("active");
+
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".date-tab").forEach(tab => tab.classList.remove("active"));
+                btn.classList.add("active");
+                loadMatches(formattedDate);
+            });
+
+            choiceDateContainer.appendChild(btn);
+        }
+
+        // Show loader
+        function showLoader() {
+            matchListDOM.innerHTML = `
+                <div class="d-flex justify-content-center align-items-center py-4">
+                    <div class="spinner-border text-warning" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Render matches with toggleable accordion
+        function renderMatches(matches) {
+            matchListDOM.innerHTML = `<div class="predictions-container"></div>`;
+            const container = matchListDOM.querySelector(".predictions-container");
+
+            if (matches.length === 0) {
+                container.innerHTML = `<div class="loader">No matches available for this date.</div>`;
+                return;
+            }
+
+            matches.forEach((match, index) => {
+                const accordionId = `accordionItem${index}`;
+                const collapseId = `collapse${index}`;
+                const headingId = `heading${index}`;
+
+                const card = document.createElement("article");
+                card.className = "prediction-card mb-4";
+
+                card.innerHTML = `
+                    <div class="accordion accordion-flush" id="${accordionId}">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="${headingId}">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#${collapseId}" aria-expanded="false" aria-controls="${collapseId}">
+                                    ${match.home} vs ${match.away}
+                                </button>
+                            </h2>
+                            <div id="${collapseId}" class="accordion-collapse collapse" aria-labelledby="${headingId}">
+                                <div class="accordion-body">
+                                    <div class="match-header">
+                                        <div class="team">
+                                            <img src="${match.homeLogo}" alt="${match.home} logo" class="team-logo" />
+                                            <div class="team-name">${match.home}</div>
+                                        </div>
+                                        <div class="match-score">${match.score}</div>
+                                        <div class="team">
+                                            <img src="${match.awayLogo}" alt="${match.away} logo" class="team-logo" />
+                                            <div class="team-name">${match.away}</div>
+                                        </div>
+                                    </div>
+                                    <div class="match-info">${match.league} • ${match.time}</div>
+                                    <div class="prediction-details">Prediction: ${match.prediction}</div>
+                                    <div class="confidence-badge">
+                                        Confidence: ${match.confidence}%
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+
+            // Toggle behavior: close previous, toggle clicked
+            const allButtons = container.querySelectorAll(".accordion-button");
+            allButtons.forEach(button => {
+                button.addEventListener("click", () => {
+                    const currentCollapse = document.querySelector(button.dataset.bsTarget);
+                    const isOpen = currentCollapse.classList.contains("show");
+
+                    container.querySelectorAll(".accordion-collapse").forEach(collapse => {
+                        if (collapse !== currentCollapse) collapse.classList.remove("show");
+                    });
+
+                    if (isOpen) currentCollapse.classList.remove("show");
+                    else currentCollapse.classList.add("show");
+                });
+            });
+        }
+
+        // Load matches for a date
+        function loadMatches(date) {
+            showLoader();
+            setTimeout(() => {
+                const matches = matchesDB[date] || [];
+                renderMatches(matches);
+            }, 800);
+        }
+
+        // Initial load
+        const todayKey = `${today.getDate()}-${today.getMonth() + 1}-${today.getFullYear()}`;
+        loadMatches(todayKey);
+
+    </script>
+
+</body>
+
+</html>

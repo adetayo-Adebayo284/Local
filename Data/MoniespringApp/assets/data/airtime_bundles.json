@@ -1,0 +1,216 @@
+{
+  "airtimeAmounts": [
+    {
+      "operatorName": "AIR",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "pay": "500",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "pay": "100",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "pay": "200",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "pay": "500",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "pay": "1000",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "pay": "2000",
+            "cashback": "1"
+          }
+        }
+      ]
+    },
+    {
+      "operatorName": "ETI",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "50",
+            "pay": "50",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "pay": "100",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "pay": "200",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "pay": "500",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "pay": "1000",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "pay": "2000",
+            "cashback": "1"
+          }
+        }
+      ]
+    },
+    {
+      "operatorName": "MTN",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "50",
+            "pay": "40",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "pay": "100",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "pay": "200",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "pay": "500",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "pay": "1000",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "pay": "2000",
+            "cashback": "1"
+          }
+        }
+      ]
+    },
+    {
+      "operatorName": "GLO",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "pay": "500",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "pay": "100",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "pay": "200",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "pay": "500",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "pay": "1000",
+            "cashback": "1"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "pay": "2000",
+            "cashback": "1"
+          }
+        }
+      ]
+    }
+  ]
+}

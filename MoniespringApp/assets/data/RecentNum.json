@@ -1,0 +1,18 @@
+{
+  "airtime": [
+    { "id": "1", "number": "081 0721 0553", "label": "me", "date": "6 July" },
+    { "id": "2", "number": "070 3500 5961", "label": "MTN", "date": "19 Sep" },
+    { "id": "3", "number": "081 4238 7451", "label": "MTN", "date": "19 Sep" },
+    {
+      "id": "4",
+      "number": "090 5873 8221",
+      "label": "Glo",
+      "date": "17 Sep"
+    }
+  ],
+  "data": [
+    { "id": "1", "number": "081 0721 0553", "label": "me", "date": "6 July" },
+    { "id": "5", "number": "080 3412 5587", "label": "GLO", "date": "10 Aug" },
+    { "id": "6", "number": "070 3500 5961", "label": "MTN", "date": "2 Sep" }
+  ]
+}

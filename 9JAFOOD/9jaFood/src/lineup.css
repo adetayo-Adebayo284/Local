@@ -1,0 +1,179 @@
+/* wrapper */
+.app-wrap {
+    padding: 18px;
+    min-height: 100vh;
+    color: #fff;
+    background-color: #000;
+    box-sizing: border-box;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+/* tabs */
+.tabs {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 14px;
+}
+
+.tab {
+    background: rgba(255, 255, 255, 0.06);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: #cfead0;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.tab.active {
+    background: #3be256;
+    color: #013200;
+    box-shadow: 0 6px 12px rgba(59, 226, 86, 0.18);
+}
+
+/**********************
+      PITCH 
+***********************/
+.pitch {
+    width: 100%;
+    max-width: 420px;
+
+    /* Proper height */
+    aspect-ratio: 0.70;
+
+    margin: 0 auto;
+    border-radius: 18px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/**********************
+    HOME / AWAY TOGGLE
+***********************/
+.mirror-toggle {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 20;
+}
+
+/* Wrapper to style custom dropdown */
+.mirror-toggle select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    padding: 8px 8px;
+    font-size: 13px;
+    font-weight: bold;
+
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(6px);
+
+    color: #000;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+    outline: none;
+
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+/* Hover effect */
+.mirror-toggle select:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Focus effect */
+.mirror-toggle select:focus {
+    background: rgba(255, 255, 255, 0.24);
+    border-color: #fff;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Nice FAKE DROPDOWN ARROW */
+.mirror-toggle select::after {
+    content: "";
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #fff;
+
+    transform: translateY(-50%);
+}
+
+/* Fix options background */
+.mirror-toggle select option {
+    background: #111;
+    color: #fff;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/**********************
+      PLAYERS
+***********************/
+.player {
+    position: absolute;
+    width: 80px;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.avatar-wrap {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.4);
+}
+
+.player img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.player-name {
+    margin-top: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.6);
+    color: #f0f9f0;
+    line-height: 1.2;
+}
+
+/**********************
+      RESPONSIVE
+***********************/
+@media (max-width: 420px) {
+    .player {
+        width: 70px;
+    }
+
+    .avatar-wrap {
+        width: 42px;
+        height: 42px;
+    }
+
+    .player-name {
+        font-size: 11px;
+    }
+}

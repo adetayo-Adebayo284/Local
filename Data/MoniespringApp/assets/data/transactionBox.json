@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "title": "To Bank",
+    "svg": "ToBankIc"
+  },
+  {
+    "id": "2",
+    "title": "To Moniespring",
+    "icon": "toMoniespring.png"
+  },
+  {
+    "id": "3",
+    "title": "Savings",
+    "icon": "savingsNaira.png"
+  }
+]

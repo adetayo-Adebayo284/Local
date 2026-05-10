@@ -1,0 +1,192 @@
+{
+  "airtimeAmounts": [
+    {
+      "operatorName": "AIR",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "cashback": "₦ 1 Cashback"
+          }
+        }
+      ]
+    },
+    {
+      "operatorName": "ETI",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "50",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "cashback": "₦ 1 Cashback"
+          }
+        }
+      ]
+    },
+    {
+      "operatorName": "MTN",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "50",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "cashback": "₦ 1 Cashback"
+          }
+        }
+      ]
+    },
+    {
+      "operatorName": "GLO",
+      "packages": [
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "50",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "100",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "200",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "500",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "1000",
+            "cashback": "₦ 1 Cashback"
+          }
+        },
+        {
+          "amount": {
+            "currency": "NGN",
+            "value": "2000",
+            "cashback": "₦ 1 Cashback"
+          }
+        }
+      ]
+    }
+  ]
+}

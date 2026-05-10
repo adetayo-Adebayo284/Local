@@ -1,0 +1,71 @@
+{
+  "mtn": {
+    "operatorName": "MTN",
+    "Hot": [
+      {
+        "id": "1",
+        "day": "1 Day",
+        "volume": "3",
+        "size": "Gb",
+        "price": "₦ 300",
+        "cashback": "₦4 Cashback",
+        "label": "Facebook",
+        "labelIcon": true
+      }
+    ],
+    "Daily": [
+      {
+        "id": "7",
+        "plan": "500MB",
+        "duration": "1 Day",
+        "price": "₦200",
+        "cashback": "₦20"
+      }
+    ],
+    "Weekly": [
+      {
+        "id": "8",
+        "plan": "5GB",
+        "duration": "7 Days",
+        "price": "₦1500",
+        "cashback": "₦150"
+      }
+    ],
+    "Monthly": [
+      {
+        "id": "10",
+        "plan": "10GB",
+        "duration": "30 Days",
+        "price": "₦3000",
+        "cashback": "₦300"
+      }
+    ]
+  },
+
+  "glo": {
+    "operatorName": "GLO",
+    "Daily": [
+      {
+        "id": "21",
+        "plan": "250MB",
+        "duration": "1 Day",
+        "price": "₦150",
+        "cashback": "₦10"
+      }
+    ],
+    "Monthly": [
+      {
+        "id": "22",
+        "plan": "5GB",
+        "duration": "30 Days",
+        "price": "₦2500",
+        "cashback": "₦200"
+      }
+    ]
+  },
+
+  "default": {
+    "operatorName": "Default",
+    "Monthly": []
+  }
+}

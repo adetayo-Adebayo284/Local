@@ -1,0 +1,77 @@
+/* =========================
+   SUMMARY CONTAINER
+========================= */
+.summary-container {
+    background: #1a1a1a;
+    border-radius: 16px;
+    padding: 16px;
+    color: #e5e7eb;
+    box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.05),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.6);
+}
+
+.summary-container h2 {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #22c55e;
+    margin-bottom: 14px;
+}
+
+/* =========================
+   SUMMARY ROW
+========================= */
+.summary-row {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #1f2933;
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.summary-row .label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #9ca3af;
+    font-weight: 600;
+}
+
+/* =========================
+   TEAM VALUES
+========================= */
+.summary-row .team {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.summary-row .team.home {
+    text-align: left;
+    color: #22c55e;
+}
+
+.summary-row .team.away {
+    text-align: right;
+    color: #22c55e;
+}
+
+/* =========================
+   DESKTOP
+========================= */
+@media (min-width: 768px) {
+    .summary-row {
+        padding: 10px 0;
+    }
+
+    .summary-row .team {
+        font-size: 1rem;
+    }
+
+    .summary-row .label {
+        font-size: 0.8rem;
+    }
+}

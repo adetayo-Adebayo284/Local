@@ -1,0 +1,20 @@
+[
+  {
+    "items": [
+      {
+        "id": "sendMoneyviaBank",
+        "iconComponent": "TransactionHisIc",
+        "title": "Send Money",
+        "description": "Copy your account  details below",
+        "screen": null
+      },
+      {
+        "id": "sendMonek",
+        "iconComponent": "TransactionHisIc",
+        "title": "Send Money",
+        "description": "Copy your account  details below",
+        "screen": null
+      }
+    ]
+  }
+]

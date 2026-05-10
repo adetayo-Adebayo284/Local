@@ -1,0 +1,100 @@
+{
+  "Football": [
+    {
+      "id": 1,
+      "league": "Champions League",
+      "leagueLogo": "champions",
+      "status": "Live",
+      "date": "2025-11-08 07:00:00",
+      "prediction": "Over 3.5",
+      "home": { "team": "PSG", "logo": "psg" },
+      "away": { "team": "Real Madrid", "logo": "madrid" },
+      "score": { "home": 3, "away": 2 },
+      "videoId": "2Vv-BfVoq4g"
+    },
+    {
+      "id": 2,
+      "league": "Champions League",
+      "leagueLogo": "champions",
+      "status": "Finished",
+      "date": "2025-11-03 21:00:00",
+      "prediction": "Over 2.5",
+      "home": { "team": "Liverpool", "logo": "lvp" },
+      "away": { "team": "Manchester United", "logo": "manu" },
+      "score": { "home": 1, "away": 2 },
+      "videoId": ""
+    },
+    {
+      "id": 3,
+      "league": "Premier League",
+      "leagueLogo": "premier",
+      "status": "Finished",
+      "date": "2025-11-04 18:30:00",
+      "prediction": "BTTS - Yes",
+      "home": { "team": "Arsenal", "logo": "arsenal" },
+      "away": { "team": "Tottenham", "logo": "tottenham" },
+      "score": { "home": 2, "away": 2 },
+      "videoId": ""
+    },
+    {
+      "id": 4,
+      "league": "Super League",
+      "leagueLogo": "superlig",
+      "status": "Finished",
+      "date": "2025-11-05 15:00:00",
+      "prediction": "Over 1.5",
+      "home": { "team": "Galatasaray", "logo": "psg" },
+      "away": { "team": "Fenerbahce", "logo": "madrid" },
+      "score": { "home": 2, "away": 1 },
+      "videoId": ""
+    },
+    {
+      "id": 5,
+      "league": "Women's League",
+      "leagueLogo": "womanlig",
+      "status": "Finished",
+      "date": "2025-11-06 17:45:00",
+      "prediction": "Under 3.5",
+      "home": { "team": "Arsenal Women", "logo": "psg" },
+      "away": { "team": "Chelsea Women", "logo": "madrid" },
+      "score": { "home": 1, "away": 0 },
+      "videoId": ""
+    },
+    {
+      "id": 6,
+      "league": "Premier League",
+      "leagueLogo": "premier",
+      "status": "Upcoming",
+      "date": "2025-11-07 20:00:00",
+      "prediction": "BTTS - Yes",
+      "home": { "team": "Manchester City", "logo": "city" },
+      "away": { "team": "Chelsea", "logo": "chelsea" },
+      "score": { "home": 1, "away": 1 },
+      "videoId": ""
+    },
+    {
+      "id": 7,
+      "league": "Champions League",
+      "leagueLogo": "champions",
+      "status": "Upcoming",
+      "date": "2025-11-08 18:00:00",
+      "prediction": "Over 2.5",
+      "home": { "team": "Barcelona", "logo": "barca" },
+      "away": { "team": "Atletico Madrid", "logo": "atm" },
+      "score": { "home": "-", "away": "-" },
+      "videoId": ""
+    },
+    {
+      "id": 8,
+      "league": "UEFA Europa League",
+      "leagueLogo": "UEFA",
+      "status": "Upcoming",
+      "date": "2025-11-08 04:05:00",
+      "prediction": "Under 2.5",
+      "home": { "team": "Inter Milan", "logo": "inter" },
+      "away": { "team": "Napoli", "logo": "napoli" },
+      "score": { "home": "-", "away": "-" },
+      "videoId": "2Vv-BfVoq4g"
+    }
+  ]
+}

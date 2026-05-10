@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "moniespring",
+    "slug": "moniespring",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "jsEngine": "hermes",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.moniespring"
+    },
+    "softwareKeyboardLayoutMode": "pan",
+    "backgroundColor": "#000000",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-font", "expo-secure-store"],
+    "owner": "emmy9000",
+    "extra": {
+      "eas": {
+        "projectId": "4492fe8c-d7d4-428c-bc0e-8a6af245e169"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/4492fe8c-d7d4-428c-bc0e-8a6af245e169"
+    }
+  }
+}

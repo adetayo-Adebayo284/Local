@@ -1,0 +1,612 @@
+@import "./theme.css";
+@import "tailwindcss";
+
+
+/* === Layout Containers === */
+.profile-container {
+    @apply flex flex-col items-center justify-between min-h-screen p-6 text-white bg-dark font-fifa;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+/* === Main Section === */
+.profile-main {
+    @apply relative flex flex-col items-center mt-10 text-center;
+}
+
+/* === Year Text (26) === */
+.profile-year {
+    @apply text-[180px] sm:text-[220px] md:text-[260px] font-extrabold text-transparent bg-clip-text bg-gradient-to-b from-mexico-green to-mexico-red opacity-80 leading-none select-none relative top-30;
+}
+
+/* === Trophy Overlay === */
+.profile-trophy {
+    @apply absolute top-[50%] md:top-[50%] sm:top-[50%] df:top-[52%] dff:top-[54%] xs:top-[50%] 
+    left-1/2 w-40 sm:w-50 md:w-60 
+    -translate-x-1/2 -translate-y-[65%] 
+    drop-shadow-lg;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.9));
+    animation: fadeInUp 1.3s ease-in-out;
+}
+
+/* === Text Content === */
+.profile-title {
+    @apply text-xl font-bold sm:text-2xl md:text-3xl mt-36 sm:mt-44 xs:pt-2;
+    animation: fadeInUp 1.6s ease-in-out;
+}
+
+.profile-subtitle {
+    @apply mt-1 text-lg font-semibold sm:text-xl text-mexico-green;
+    animation: fadeInUp 1.8s ease-in-out;
+}
+
+.profile-description {
+    @apply text-light-text text-xs sm:text-sm mt-3 max-w-[90%] sm:max-w-xs px-[20px];
+    animation: fadeInUp 2s ease-in-out;
+}
+
+/* === Next Button === */
+.profile-next-btn {
+    @apply flex items-center justify-center w-12 h-12 mt-5 mb-5 transition-all duration-300 rounded-full hover:pointer-events-auto sm:w-14 sm:h-14 bg-gradient-to-b from-mexico-green to-mexico-red ;
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.6);
+    animation: fadeInUp 2.3s ease-in-out, pulseGlow 2.5s infinite alternate;    
+}
+
+.profile-next-btn:hover {
+    @apply scale-105;
+    box-shadow: 0 0 25px rgba(34, 197, 94, 0.8);
+}
+
+.profile-next-icon {
+    @apply w-5 h-5 sm:w-6 sm:h-6;
+}
+
+
+/* Profile  */
+/* header start here  */
+.header-wrapper {
+    @apply sticky top-0 flex items-center justify-between mx-auto bg-dark z-5;
+    /* box-shadow: 0 0 12px rgba(34, 197, 94, 0.6); */
+    animation: fadeInUp 1.3s ease-in-out;
+}
+.user-info-wrapper {
+    @apply flex mx-5;
+}
+.user-profile-img {
+    @apply w-[50px] h-[50px] rounded-full cursor-pointer brightness-110
+    md:w-[60px] md:h-[60px] sm:w-[55px] sm:h-[55px] dff:w-[50px] dff:h-[50px] df:w-[45px] df:h-[45px] xs:w-[45px] xs:h-[45px] 
+}
+.user-profile-wrapper {
+    @apply block px-3;
+}
+.user-greeting-wrapper {};
+
+.user-greeting {
+    @apply md:text-[18px] sm:text-[16px] dff:text-[16px] df:text-[14px] xs:text-[14px] text-muted italic
+}
+.user-name {
+    @apply md:text-[22px] sm:text-[22px] dff:text-[18px] df:text-[16px] xs:text-[16px] font-semibold
+}
+.profile-elements{
+    @apply cursor-pointer text-light-text;
+}
+.notification-bell-icon {
+    @apply flex items-center justify-center w-12 h-12 mt-5 mb-5 mr-5 transition-all duration-300 rounded-full  hover:bg-dark-primary bg-[var(--color-dark-secondary)] hover:shadow-lg;
+    box-shadow:
+            inset 0 2px 3px rgba(255, 255, 255, 0.05),
+            /* soft top inner light */
+            inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+            /* soft bottom inner shadow */
+            0 0 2px rgba(255, 250, 250, 0.1);
+        /* gentle ambient glow (snow-like) */
+    &:hover {
+        box-shadow:
+                inset 0 2px 3px rgba(255, 255, 255, 0.05),
+                /* soft top inner light */
+                inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+                /* soft bottom inner shadow */
+                0 0 2px rgba(255, 250, 250, 0.1);
+            /* gentle ambient glow (snow-like) */
+    }
+}
+
+/* PREINDEX CONTAINER  */
+.preindex-container-wrapper{
+    @apply mx-5;
+    animation: fadeInUp 1.3s ease-in-out;
+}
+.preindex-container-wrapper .title-highlight {
+    @apply text-[32px] italic;
+}
+.preindex-container-wrapper .title-1 {
+    @apply text-muted 
+    md:text-[32px] sm:text-[32px] dff:text-[28px] df:text-[28px] xs:text-[28px] mb-2;
+}
+.preindex-container-wrapper .title-2 {
+    @apply block font-semibold font-fifa 
+    md:text-[32px] sm:text-[32px] dff:text-[28px] df:text-[28px] xs:text-[28px];
+}
+
+/* SPORT SWIPER COMPONENT  */
+/* === Hide scrollbar globally === */
+.sport-btn {
+    @apply flex items-center cursor-pointer mt-2 gap-3 px-6 py-1 rounded-full text-[18px] md:text-[20px] font-fifa transition-all duration-200 ease-in-out shrink-0 snap-start select-none brightness-110;
+    box-shadow:
+            inset 0 2px 3px rgba(255, 255, 255, 0.05),
+            /* soft top inner light */
+            inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+            /* soft bottom inner shadow */
+            0 0 2px rgba(255, 250, 250, 0.1);
+        /* gentle ambient glow (snow-like) */
+}
+.sport-btn-img-wrapper {
+    @apply flex items-center justify-center w-8 h-8 md:w-10 md:h-10 rounded-full bg-[var(--color-dark-secondary)];
+}
+.sport-btn-img {
+    @apply object-contain w-8 h-8 md:h-10 md:w-10 brightness-110;
+}
+.sport-btn-text {
+    @apply whitespace-nowrap text-[14px] md:text-[16px];
+}
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    @apply flex gap-3 px-2 py-3 overflow-x-auto scroll-smooth snap-x snap-mandatory;
+    scrollbar-width: none;
+}
+
+/* TOP EVENT AND VIEW ALL BUTTONS  */
+.more-details {
+    @apply inline-flex justify-between w-full mt-4;
+}
+
+.top-events {
+    @apply font-medium
+    md:text-[22px] sm:text-[22px] dff:text-[18px] df:text-[18px] xs:text-[16px];
+}
+.view-all {
+    @apply md:text-[16px] sm:text-[16px] dff:text-[16px] df:text-[14px] xs:text-[14px] cursor-pointer;
+}
+
+
+/* ==============================
+   ⚽ LEAGUE CARD COMPONENT STYLING
+   ============================== */
+
+/* CARD WRAPPER */
+.league-container {
+    @apply w-full;
+}
+.league-container::-webkit-scrollbar {
+    display: none;
+}
+.league-card-wrapper {
+    /* @apply overflow-x-auto md:flex sm:flex dff:flex scroll-smooth; */
+    -webkit-overflow-scrolling: touch;
+    gap: 10px;
+}
+
+.league-card-slider {
+    @apply w-full dff:flex dff:overflow-x-scroll dff:whitespace-nowrap dff:scroll-smooth dff:snap-x dff:snap-mandatory;
+}
+/* Hide scrollbar */
+.league-card-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+/* CARD BODY */
+.league-card {
+    @apply rounded-[30px] bg-accent-green md:mr-[10px] my-2 p-4 relative overflow-hidden transition-all duration-300 ease-in-out
+    lg:hover:-translate-y-2;
+    box-shadow:
+            inset 0 2px 3px rgba(255, 255, 255, 0.05),
+            /* soft top inner light */
+            inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+            /* soft bottom inner shadow */
+            0 0 2px rgba(255, 250, 250, 0.1);
+        /* gentle ambient glow (snow-like) */
+}
+
+/* === Curved Cut-Off Effects === */
+
+/* Top curve */
+/* .league-card::before {
+    content: "";
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 60px;
+    background: #0a0a0a;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    z-index: 5;
+} */
+ 
+/* Bottom curve */
+.league-card::after {
+    content: "";
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 60px;
+    background: #0a0a0a;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    z-index: 2;
+}
+
+/* HEADER */
+.league-card-header {
+    @apply flex justify-between align-middle;
+}
+
+.league-card-logo {
+    @apply object-contain w-6 h-6 mr-2 md:w-6 md:h-6 brightness-110;
+}
+
+.league-card-name {
+    @apply flex overflow-x-auto whitespace-nowrap scroll-smooth snap-x snap-mandatory;
+}
+
+.league-card-name::-webkit-scrollbar {
+    display: none;
+}
+
+.league-name {
+    @apply text-dark font-bold md:text-[18px] sm:text-[18px] dff:text-[18px] df:text-[18px] xs:text-[16px];
+}
+
+.league-status {
+    @apply text-[14px] bg-dark rounded-full text-light-text font-[600] px-3 py-[2px] sm:px-4 sm:py-[2px] md:px-5 md:py-[3px] flex items-center justify-center cursor-pointer;
+    box-shadow: var(--shadow-soft);
+}
+
+/* BODY */
+.league-team-wraper {
+    @apply flex justify-between py-5;
+}
+
+.league-team-home {
+    @apply justify-center align-middle;
+}
+
+.league-logo-wapper {
+    @apply object-contain bg-[#fff] rounded-full cursor-pointer 
+    md:w-[75px] md:h-[75px] sm:w-[75px] sm:h-[75px] dff:w-[70px] dff:h-[70px] df:w-[60px] df:h-[60px] xs:w-[55px] xs:h-[55px];
+}
+
+.league-team-logo {
+    @apply brightness-110 
+    md:w-[75px] md:h-[75px] sm:w-[75px] sm:h-[75px] dff:w-[70px] dff:h-[70px] df:w-[60px] df:h-[60px] xs:w-[55px] xs:h-[55px] rounded-full;
+}
+
+.league-team-name {
+    @apply text-center py-2 text-dark font-bold w-[65px]
+    overflow-x-auto whitespace-nowrap scroll-smooth snap-x snap-mandatory 
+    md:text-[18px] sm:text-[18px] dff:text-[18px] df:text-[16px] xs:text-[14px];
+}
+.league-team-name::-webkit-scrollbar {
+    display: none;
+}
+
+.league-fixture-date-wapper {
+    @apply justify-center inline-block align-middle;
+}
+/* Hide scrollbar for all browsers */
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+/* === Skeleton Loader === */
+.skeleton-card {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    animation: pulse-bg 1.2s ease-in-out infinite;
+}
+
+.skeleton-header {
+    width: 100%;
+    height: 120px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #1f1f1f 25%, #2b2b2b 50%, #1f1f1f 75%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.5s linear infinite;
+}
+
+.skeleton-body {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.skeleton-line {
+    height: 12px;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #1f1f1f 25%, #2b2b2b 50%, #1f1f1f 75%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.5s linear infinite;
+}
+
+.skeleton-line.short {
+    width: 60%;
+}
+
+/* === Animations === */
+@keyframes skeleton-shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+@keyframes pulse-bg {
+    0%,
+    100% {
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    50% {
+        background-color: rgba(255, 255, 255, 0.08);
+    }
+}
+
+
+
+/* DATE  */
+.league-fixture-date {
+    @apply w-30 font-bold text-center text-dark-olive overflow-x-scroll snap-x snap-mandatory text-nowrap
+    md:text-[16px] sm:text-[16px] dff:text-[16px] df:text-[14px] xs:text-[14px] ;
+}
+
+.score-versus {
+    @apply text-center text-[32px] text-dark font-[600]
+    md:text-[32px] sm:text-[32px] dff:text-[32px] df:text-[24px] xs:text-[24px];
+}
+
+.league-fixture-prediction {
+    @apply py-1 mx-[5px] font-extrabold text-center rounded-[5px] cursor-pointer text-light-text hover:bg-dark-primary bg-[var(--color-dark-secondary)]
+    md:text-[14px] sm:text-[14px] dff:text-[14px] df:text-[14px] xs:text-[14px];
+    &:hover {
+            box-shadow:
+                inset 0 2px 3px rgba(255, 255, 255, 0.05),
+                /* soft top inner light */
+                inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+                /* soft bottom inner shadow */
+                0 0 2px rgba(255, 250, 250, 0.1);
+            /* gentle ambient glow (snow-like) */
+            
+        }
+}
+
+/* NOTIFICATION CONTAINER */
+.noti-container {
+    @apply px-5 py-6 space-y-6;
+    animation: fadeInUp 1.3s ease-in-out;
+}
+.noti-header {
+    @apply flex fixed top-[0] z-2 items-center justify-between  text-lg font-semibold text-white bg-dark py-3 w-full;
+}
+.noti-back-icon {
+    @apply flex items-center gap-2 transition cursor-pointer hover:opacity-80;
+}
+.noti-back-text {
+    @apply text-sm font-medium tracking-wide sm:text-base;
+}
+.noti-msg-body-container {
+    @apply mt-12 space-y-4;
+}
+.noti-msg-body-wrapper {
+    @apply bg-[var(--color-dark-secondary)] p-[8px]
+}
+
+
+/* DATE SELECTION CONTAINER */
+.main-container {
+    animation: fadeInUp 1.3s ease-in-out;
+}
+
+.date-selection-wrapper {
+    @apply flex justify-between w-full gap-2 px-5 align-middle brightness-120;
+}
+
+.day-wrapper {
+    @apply rounded-full pt-[4px] px-[4px] pb-[3px] text-light-text bg-dark-secondary font-bold text-center transition-all duration-300;
+}
+
+.day-wrapper:hover {
+    @apply bg-accent-green text-dark;
+}
+
+.day-wrapper:hover>.week-date {
+    @apply rounded-full text-light-text bg-dark;
+}
+
+.week-name {
+    @apply p-1;
+}
+
+.week-date {
+    @apply p-2 transition-all duration-300 ease-in-out bg-transparent rounded-full text-light-text;
+    box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.05),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+        0 0 2px rgba(255, 250, 250, 0.1);
+}
+
+/* ✅ ACTIVE STATE */
+.active-day {
+    @apply rounded-full shadow-lg bg-accent-green text-dark;
+    box-shadow:
+            inset 0 2px 3px rgba(255, 255, 255, 0.05),
+            inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+            0 0 2px rgba(255, 250, 250, 0.1);
+}
+
+.active-day .week-date {
+    @apply rounded-full shadow-inner bg-dark text-light-text;
+}
+
+
+/* LIVE MATCH HEADER (with curved top) */
+.live-match-header {
+    @apply bg-dark;
+    position: relative;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 55px;
+    border-bottom-left-radius: 70px;
+    border-bottom-right-radius: 70px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    z-index: 1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.live-match-header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 40px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2));
+}
+
+.live-match-status {
+    background: rgba(255, 0, 0, 0.85);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 9999px;
+    font-size: 10px;
+    font-weight: 700;
+    box-shadow: 0 0 6px rgba(255, 0, 0, 0.6);
+}
+
+.live-match-timer {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 2px 8px;
+    border-radius: 8px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+.live-match-prediction {
+    background: var(--color-accent-normal);
+    padding: 2px 10px;
+    border-radius: 9999px;
+    font-size: 10px;
+    font-weight: 600;
+    box-shadow: 0 0 6px rgba(0, 255, 0, 0.5);
+}
+
+/* FOOTBALL FIXTURE CARD  */
+
+.football-fixture-container {
+    @apply w-full h-auto mb-4 ;
+}
+.football-fixture-wrapper {
+    @apply w-auto;
+}
+.football-fixture-card {
+    @apply flex justify-between p-3 align-middle transition-all duration-300 border border-transparent bg-dark-secondary rounded-3xl;
+    box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.05),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.6), 
+        0 0 2px rgba(255, 250, 250, 0.1);
+}
+/* .football-team{
+    @apply ;
+} */
+.football-team-home {
+    @apply bg-white rounded-full
+    md:w-[75px] md:h-[75px] sm:w-[75px] sm:h-[75px] dff:w-[70px] dff:h-[70px] df:w-[60px] df:h-[60px] xs:w-[55px] xs:h-[55px];
+}
+.football-fixture-middle {
+    @apply relative flex flex-col items-center text-center ;
+}
+.fifa {
+    @apply  mb-2 overflow-x-auto text-sm text-gray-400 text-nowrap scroll-smooth snap-x snap-mandatory;
+}
+.filter {
+    box-shadow:
+            inset 0 2px 3px rgba(255, 255, 255, 0.05),
+            inset 0 -2px 3px rgba(0, 0, 0, 0.6),
+            0 0 2px rgba(255, 250, 250, 0.1);
+}
+iframe {
+    pointer-events: none !important;
+}
+
+/* === Smooth Mobile-Like Scroll === */
+body {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    overflow-y: scroll;
+}
+
+body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+body {
+    scrollbar-width: none;
+}
+
+
+/* === Animations === */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulseGlow {
+    from {
+        box-shadow: 0 0 15px rgba(34, 197, 94, 0.5);
+    }
+
+    to {
+        box-shadow: 0 0 30px rgba(239, 68, 68, 0.7);
+    }
+}

@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+    /* === Colors === */
+    --color-dark: #0a1a0a;/*0a1a0a 1C1F0F */
+    --color-gold: #d4af37;
+    --color-c1: #1C1B1E;
+    --color-c2: #3A3E2B;
+    --color-dark-olive: #303616;
+    --color-mexico-green: #22c55e;
+    --color-mexico-red: #ef4444;
+    --color-light-text: #d1d5db;
+
+    /* 🎨 Additional Refined Colors (from UI design sample) */
+    --color-dark-primary: #0C0F0C;
+    /* Deep dark background */
+    --color-dark-secondary: #1A1F25; /* 1C201C */
+    /* Slightly lighter for gradients */
+    --color-main: #EAEAEA;
+    /* Soft white main text */
+    --color-strong: #FFFFFF;
+    /* Bright white bold titles */
+    --color-muted: #BDBDBD;
+    /* Subtle gray subtext */
+    --color-accent-normal: rgba(0, 128, 0, 0.8); /*A4FF2F */
+    --color-accent-green: #A4FF2F; /*A4FF2F */
+    /* Vibrant neon green */
+    /* Bright neon green (Football outline) */
+    --color-accent-green-glow: #00FF66;
+    /* Neon glow edge */
+    --color-accent-yellow: #D4AF37;
+    /* Gold accent reused */
+    --color-error: #EF4444;
+    /* Error red reused */
+
+    /* === Shadows === */
+    --shadow-glow: 0 0 15px rgba(0, 255, 102, 0.6);
+    --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.1);
+    --shadow-strong: 0 8px 25px rgba(0, 0, 0, 0.2);
+    --shadow-green-glow: 0 0 15px rgba(164, 255, 47, 0.6);
+    /* New: matches button glow */
+
+    /* === Fonts === */
+    --font-fifa: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+    /* === Custom Breakpoints === */
+    --breakpoint-xs: 320px;
+    --breakpoint-df: 360px;
+    --breakpoint-dff: 488px;
+    /* for example, devices smaller than sm */
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-mlg: 920px;
+    --breakpoint-lg: 1080px;
+    --breakpoint-xlg: 1200px;
+}
+
+body {
+    @apply text-white bg-dark font-fifa;
+
+    /* Smooth mobile-like scrolling */
+    scroll-behavior: smooth !important;
+    -webkit-overflow-scrolling: touch !important;
+
+    /* Hide scrollbar visually but keep scrolling functional */
+    overflow-y: scroll !important;
+}
+
+/* Hide scrollbar for Chrome, Safari, Edge */
+body::-webkit-scrollbar {
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* Hide scrollbar for Firefox */
+body {
+    scrollbar-width: none !important;
+    /* hides in Firefox */
+}

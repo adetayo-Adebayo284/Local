@@ -1,0 +1,62 @@
+[
+  {
+    "items": [
+      {
+        "id": "1",
+        "iconComponent": "TransactionHisIc",
+        "title": "Transaction History",
+        "screen": "TransactionHistory"
+      },
+      {
+        "id": "2",
+        "iconComponent": "AccountLimIc",
+        "title": "Account Limit",
+        "description": "View your ttransaction limits",
+        "screen": "AccountLimit"
+      },
+      {
+        "id": "3",
+        "iconComponent": "NairaIcon",
+        "title": "Savings",
+        "screen": ""
+      }
+    ]
+  },
+
+  {
+    "items": [
+      {
+        "id": "4",
+        "iconComponent": "StoreIcon",
+        "title": "Business Hub",
+        "description": "Receive money for your business",
+        "screen": ""
+      },
+      {
+        "id": "5",
+        "iconComponent": "BankcardIc",
+        "title": "Banks and Cards",
+        "description": "Add payment option",
+        "screen": ""
+      },
+      {
+        "id": "6",
+        "iconComponent": "ShieldCheckIcon",
+        "title": "Security Center",
+        "screen": ""
+      },
+      {
+        "id": "7",
+        "iconComponent": "HeadsetIcon",
+        "title": "Customer servce",
+        "screen": ""
+      },
+      {
+        "id": "8",
+        "iconComponent": "FeedBackIc",
+        "title": "Feedback",
+        "screen": "FeedBackScr"
+      }
+    ]
+  }
+]

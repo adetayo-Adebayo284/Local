@@ -1,0 +1,847 @@
+LETS REMOVE THIS const matches=[ {
+    id: 1,
+        homeTeam: "France",
+        awayTeam: "Portugal",
+        homeFlag: franceFlag,
+        awayFlag: portugalFlag,
+        homePlayer: mbappe,
+        awayPlayer: ronaldo,
+        score: "1:1",
+        stadium: "Old Trafford",
+        prediction: "Over 2.5",
+        timer: "45:00",
+}
+
+,
+{
+id: 2,
+    homeTeam: "Brazil",
+    awayTeam: "Argentina",
+    homeFlag: portugalFlag,
+    awayFlag: franceFlag,
+    homePlayer: ronaldo,
+    awayPlayer: mbappe,
+    score: "2:3",
+    stadium: "Maracanã",
+    prediction: "Both Teams to Score",
+    timer: "78:00",
+}
+
+,
+{
+id: 3,
+    homeTeam: "Brazil",
+    awayTeam: "Argentina",
+    homeFlag: portugalFlag,
+    awayFlag: franceFlag,
+    homePlayer: ronaldo,
+    awayPlayer: mbappe,
+    score: "2:3",
+    stadium: "Maracanã",
+    prediction: "Both Teams to Score",
+    timer: "78:00",
+}
+
+,
+];
+
+
+IN THIS CODE import React from "react";
+
+import {
+    Swiper,
+    SwiperSlide
+}
+
+from "swiper/react";
+import "swiper/css";
+import "swiper/css/pagination";
+
+import {
+    Pagination
+}
+
+from "swiper/modules";
+
+import franceFlag from "../assets/img/franceFlag.png";
+import portugalFlag from "../assets/img/purtugarFlag.jpg";
+import mbappe from "../assets/img/home_player.png";
+import ronaldo from "../assets/img/ronaldo.png";
+import stadiumBg from "../assets/img/stadium.jpg";
+import League from "../Components/League";
+
+export default function LiveMatchCard() {
+    const matches=[ {
+        id: 1,
+            homeTeam: "France",
+            awayTeam: "Portugal",
+            homeFlag: franceFlag,
+            awayFlag: portugalFlag,
+            homePlayer: mbappe,
+            awayPlayer: ronaldo,
+            score: "1:1",
+            stadium: "Old Trafford",
+            prediction: "Over 2.5",
+            timer: "45:00",
+    }
+
+    ,
+    {
+    id: 2,
+        homeTeam: "Brazil",
+        awayTeam: "Argentina",
+        homeFlag: portugalFlag,
+        awayFlag: franceFlag,
+        homePlayer: ronaldo,
+        awayPlayer: mbappe,
+        score: "2:3",
+        stadium: "Maracanã",
+        prediction: "Both Teams to Score",
+        timer: "78:00",
+}
+
+,
+{
+id: 3,
+    homeTeam: "Brazil",
+    awayTeam: "Argentina",
+    homeFlag: portugalFlag,
+    awayFlag: franceFlag,
+    homePlayer: ronaldo,
+    awayPlayer: mbappe,
+    score: "2:3",
+    stadium: "Maracanã",
+    prediction: "Both Teams to Score",
+    timer: "78:00",
+}
+
+,
+];
+
+return (<div className="live-match-container" > <Swiper pagination= {
+            {
+            clickable: true
+        }
+    }
+
+    modules= {
+        [Pagination]
+    }
+
+    className="w-full mySwiper"
+
+    spaceBetween= {
+        20
+    }
+
+    > {
+        matches.map((match)=> (<SwiperSlide key= {
+                    match.id
+                }
+
+                > <div className="w-full h-[15rem] flex items-center select-none cursor-pointer
+ justify-center rounded-3xl shadow-[0_8px_30px_rgba(0, 0, 0, 0.6)] overflow-hidden">
+ <div className="relative w-full h-full overflow-hidden bg-center bg-cover rounded-3xl"
+
+                style= {
+                        {
+                        backgroundImage: `url(${stadiumBg})`
+                    }
+                }
+
+                > {
+                    /* Overlay */
+                }
+
+                <div className="absolute inset-0 bg-black/40" ></div> {
+                    /* Header */
+                }
+
+                <div className="live-match-header" > <span className="live-match-status" >LIVE</span> <span className="live-match-timer" > {
+                    match.timer
+                }
+
+                </span> <span className="live-match-prediction" > {
+                    match.prediction
+                }
+
+                </span> </div> {
+                    /* Stadium */
+                }
+
+                <div className="absolute top-[110px] left-1/2 -translate-x-1/2 text-white text-[13px] font-medium italic drop-shadow-md" > {
+                    match.stadium
+                }
+
+                </div> {
+                    /* Player Images */
+                }
+
+                <img src= {
+                    match.homePlayer
+                }
+
+                alt= {
+                    `$ {
+                        match.homeTeam
+                    }
+
+                    Player`
+                }
+
+                className="absolute bottom-15 left-[-15px] w-[120px] object-contain z-1"
+
+                /> <img src= {
+                    match.awayPlayer
+                }
+
+                alt= {
+                    `$ {
+                        match.awayTeam
+                    }
+
+                    Player`
+                }
+
+                className="absolute bottom-15 right-[-15px] w-[120px] object-contain z-1"
+
+                /> {
+                    /* Scoreboard */
+                }
+
+                <div className="absolute bottom-[20px] left-1/2 -translate-x-1/2 w-full z-2" > <div className="live-scoreboard-container relative flex items-center justify-between space-x-4 mx-4
+ bg-white/10 backdrop-blur-md rounded-full py-2 px-2 border border-white/10 shadow-[0_4px_20px_rgba(0, 0, 0, 0.3)]">
+
+
+                    {
+                    /* Home Team */
+                }
+
+                <div className="flex flex-col items-center" > <div className="w-[65px] h-[65px] bg-white rounded-full flex items-center justify-center shadow-md" > <img src= {
+                    match.homeFlag
+                }
+
+                alt= {
+                    `$ {
+                        match.homeTeam
+                    }
+
+                    Flag`
+                }
+
+                className="object-cover w-full h-full rounded-full brightness-110"
+
+                /> </div> </div> {
+                    /* Score */
+                }
+
+                <div className="text-white text-[40px] font-extrabold drop-shadow-lg" > {
+                    match.score.split(":")[0]
+                }
+
+                <span className="text-white/80" >:</span> {
+                    match.score.split(":")[1]
+                }
+
+                </div> {
+                    /* Away Team */
+                }
+
+                <div className="flex flex-col items-center" > <div className="w-[65px] h-[65px] bg-white rounded-full flex items-center justify-center shadow-md" > <img src= {
+                    match.awayFlag
+                }
+
+                alt= {
+                    `$ {
+                        match.awayTeam
+                    }
+
+                    Flag`
+                }
+
+                className="object-cover w-full h-full rounded-full brightness-110"
+                /> </div> </div> </div> </div> </div> </div> </SwiperSlide>))
+    }
+
+    </Swiper> <League /> </div>);
+}
+
+SO,
+USE THIS JSON TO CHECK THE TIME AND DATE THAT THE MATCH WILL BE PLAYED THEN IF IT MATCH MY COUNTRY TIME LET THE LIVE MATCH BADGE UPDATE AND TURNS GREEN BACKGROUND;
+IF NOT SHUFFLE THE JSON AND LOOK FOR THE TIME IF NOT UPDATE THE LIFE TO UPCOMING IF SIMILAR;
+IF NOT LIVE,
+UPCOMING WILL BE AVAILABLE ELSE MOVE THE DATE COMPONENT TO THE NEXT SINCE ITS A WEEK AND CHECK FOR THE DATE OF THE MATCH ALSO AND UPDATE THE CARD ACCORDINLY LIVEMATCHSWIPER.JSX import React from "react";
+
+import {
+    Swiper,
+    SwiperSlide
+}
+
+from "swiper/react";
+import "swiper/css";
+import "swiper/css/pagination";
+
+import {
+    Pagination
+}
+
+from "swiper/modules";
+
+import franceFlag from "../assets/img/franceFlag.png";
+import portugalFlag from "../assets/img/purtugarFlag.jpg";
+import mbappe from "../assets/img/home_player.png";
+import ronaldo from "../assets/img/ronaldo.png";
+import stadiumBg from "../assets/img/stadium.jpg";
+import League from "../Components/League";
+
+export default function LiveMatchCard() {
+    const matches=[ {
+        id: 1,
+            homeTeam: "France",
+            awayTeam: "Portugal",
+            homeFlag: franceFlag,
+            awayFlag: portugalFlag,
+            homePlayer: mbappe,
+            awayPlayer: ronaldo,
+            score: "1:1",
+            stadium: "Old Trafford",
+            prediction: "Over 2.5",
+            timer: "45:00",
+    }
+
+    ,
+    {
+    id: 2,
+        homeTeam: "Brazil",
+        awayTeam: "Argentina",
+        homeFlag: portugalFlag,
+        awayFlag: franceFlag,
+        homePlayer: ronaldo,
+        awayPlayer: mbappe,
+        score: "2:3",
+        stadium: "Maracanã",
+        prediction: "Both Teams to Score",
+        timer: "78:00",
+}
+
+,
+{
+id: 3,
+    homeTeam: "Brazil",
+    awayTeam: "Argentina",
+    homeFlag: portugalFlag,
+    awayFlag: franceFlag,
+    homePlayer: ronaldo,
+    awayPlayer: mbappe,
+    score: "2:3",
+    stadium: "Maracanã",
+    prediction: "Both Teams to Score",
+    timer: "78:00",
+}
+
+,
+];
+
+return (<div className="live-match-container" > <Swiper pagination= {
+            {
+            clickable: true
+        }
+    }
+
+    modules= {
+        [Pagination]
+    }
+
+    className="w-full mySwiper"
+
+    spaceBetween= {
+        20
+    }
+
+    > {
+        matches.map((match)=> (<SwiperSlide key= {
+                    match.id
+                }
+
+                > <div className="w-full h-[15rem] flex items-center select-none cursor-pointer
+ justify-center rounded-3xl shadow-[0_8px_30px_rgba(0, 0, 0, 0.6)] overflow-hidden">
+ <div className="relative w-full h-full overflow-hidden bg-center bg-cover rounded-3xl"
+
+                style= {
+                        {
+                        backgroundImage: `url(${stadiumBg})`
+                    }
+                }
+
+                > {
+                    /* Overlay */
+                }
+
+                <div className="absolute inset-0 bg-black/40" ></div> {
+                    /* Header */
+                }
+
+                <div className="live-match-header" > <span className="live-match-status" >LIVE</span> <span className="live-match-timer" > {
+                    match.timer
+                }
+
+                </span> <span className="live-match-prediction" > {
+                    match.prediction
+                }
+
+                </span> </div> {
+                    /* Stadium */
+                }
+
+                <div className="absolute top-[110px] left-1/2 -translate-x-1/2 text-white text-[13px] font-medium italic drop-shadow-md" > {
+                    match.stadium
+                }
+
+                </div> {
+                    /* Player Images */
+                }
+
+                <img src= {
+                    match.homePlayer
+                }
+
+                alt= {
+                    `$ {
+                        match.homeTeam
+                    }
+
+                    Player`
+                }
+
+                className="absolute bottom-15 left-[-15px] w-[120px] object-contain z-1"
+
+                /> <img src= {
+                    match.awayPlayer
+                }
+
+                alt= {
+                    `$ {
+                        match.awayTeam
+                    }
+
+                    Player`
+                }
+
+                className="absolute bottom-15 right-[-15px] w-[120px] object-contain z-1"
+
+                /> {
+                    /* Scoreboard */
+                }
+
+                <div className="absolute bottom-[20px] left-1/2 -translate-x-1/2 w-full z-2" > <div className="live-scoreboard-container relative flex items-center justify-between space-x-4 mx-4
+ bg-white/10 backdrop-blur-md rounded-full py-2 px-2 border border-white/10 shadow-[0_4px_20px_rgba(0, 0, 0, 0.3)]">
+
+
+                    {
+                    /* Home Team */
+                }
+
+                <div className="flex flex-col items-center" > <div className="w-[65px] h-[65px] bg-white rounded-full flex items-center justify-center shadow-md" > <img src= {
+                    match.homeFlag
+                }
+
+                alt= {
+                    `$ {
+                        match.homeTeam
+                    }
+
+                    Flag`
+                }
+
+                className="object-cover w-full h-full rounded-full brightness-110"
+
+                /> </div> </div> {
+                    /* Score */
+                }
+
+                <div className="text-white text-[40px] font-extrabold drop-shadow-lg" > {
+                    match.score.split(":")[0]
+                }
+
+                <span className="text-white/80" >:</span> {
+                    match.score.split(":")[1]
+                }
+
+                </div> {
+                    /* Away Team */
+                }
+
+                <div className="flex flex-col items-center" > <div className="w-[65px] h-[65px] bg-white rounded-full flex items-center justify-center shadow-md" > <img src= {
+                    match.awayFlag
+                }
+
+                alt= {
+                    `$ {
+                        match.awayTeam
+                    }
+
+                    Flag`
+                }
+
+                className="object-cover w-full h-full rounded-full brightness-110"
+                /> </div> </div> </div> </div> </div> </div> </SwiperSlide>))
+    }
+
+    </Swiper> <League /> </div>);
+}
+
+DATESELECTION.JSX import React,
+{
+useState,
+useEffect,
+useRef
+}
+
+from "react";
+
+export default function DateSelection() {
+    const [currentDate,
+    setCurrentDate]=useState(new Date());
+    const [weekDates,
+    setWeekDates]=useState([]);
+    const [showPicker,
+    setShowPicker]=useState(false);
+    const [showTooltip,
+    setShowTooltip]=useState(false);
+
+    const pickerRef=useRef(null);
+    const touchStartX=useRef(0);
+    const touchEndX=useRef(0);
+    const holdTimer=useRef(null);
+
+    useEffect(()=> {
+            generateWeek(currentDate);
+        }
+
+        , [currentDate]);
+
+    useEffect(()=> {
+            const handleClickOutside=(e)=> {
+                if (pickerRef.current && !pickerRef.current.contains(e.target)) {
+                    setShowPicker(false);
+                }
+            }
+
+            ;
+            if (showPicker) document.addEventListener("mousedown", handleClickOutside);
+            return ()=> document.removeEventListener("mousedown", handleClickOutside);
+        }
+
+        , [showPicker]);
+
+    const generateWeek=(date)=> {
+        const startOfWeek=new Date(date);
+        startOfWeek.setDate(date.getDate() - date.getDay());
+        const days=[];
+
+        for (let i=0; i < 7; i++) {
+            const temp=new Date(startOfWeek);
+            temp.setDate(startOfWeek.getDate() + i);
+            days.push(temp);
+        }
+
+        setWeekDates(days);
+    }
+
+    ;
+
+    const flashTooltip=()=> {
+        setShowTooltip(true);
+        setTimeout(()=> setShowTooltip(false), 1000);
+    }
+
+    ;
+
+    const nextWeek=()=> {
+        const next=new Date(currentDate);
+        next.setDate(currentDate.getDate() + 7);
+        setCurrentDate(next);
+        flashTooltip();
+    }
+
+    ;
+
+    const prevWeek=()=> {
+        const prev=new Date(currentDate);
+        prev.setDate(currentDate.getDate() - 7);
+        setCurrentDate(prev);
+        flashTooltip();
+    }
+
+    ;
+
+    const handleTouchStart=(e)=>(touchStartX.current=e.touches[0].clientX);
+    const handleTouchMove=(e)=>(touchEndX.current=e.touches[0].clientX);
+
+    const handleTouchEnd=()=> {
+        const diff=touchStartX.current - touchEndX.current;
+        if (Math.abs(diff) > 50) diff>0 ? nextWeek(): prevWeek();
+    }
+
+    ;
+
+    const handleMouseDown=()=> {
+        holdTimer.current=setTimeout(()=> setShowPicker(true), 600);
+    }
+
+    ;
+    const handleMouseUp=()=>clearTimeout(holdTimer.current);
+    const handleMouseLeave=()=>clearTimeout(holdTimer.current);
+
+    const handleDateChange=(e)=> {
+        const newDate=new Date(e.target.value);
+
+        if ( !isNaN(newDate)) {
+            setCurrentDate(newDate);
+            setShowPicker(false);
+            flashTooltip();
+        }
+    }
+
+    ;
+
+    // select by clicking on a day
+    const handleDayClick=(day)=> {
+        setCurrentDate(day);
+        flashTooltip();
+    }
+
+    ;
+
+    const days=["Sun",
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"];
+    console.log(weekDates);
+
+    return (<div className="relative flex flex-col items-center overflow-x-scroll select-none scrollbar-hide text-light-text "
+
+        onTouchStart= {
+            handleTouchStart
+        }
+
+        onTouchMove= {
+            handleTouchMove
+        }
+
+        onTouchEnd= {
+            handleTouchEnd
+        }
+
+        > {
+            /* Tooltip */
+        }
+
+            {
+            showTooltip && (<div className="absolute top-[-2.5rem] px-3 py-1 text-sm font-semibold text-dark bg-light-text rounded-full shadow-lg animate-fade-in-out" > {
+                    currentDate.toLocaleString("default", {
+                        month: "long"
+                    })
+            }
+
+                {
+                " "
+            }
+
+                {
+                currentDate.getFullYear()
+            }
+
+            </div>)
+    }
+
+        {
+        /* Date Picker */
+    }
+
+        {
+        showPicker && (<div ref= {
+                pickerRef
+            }
+
+            className="absolute z-10 flex flex-col items-center gap-2 p-3 rounded-lg shadow-lg bg-dark-secondary"
+            > <input type="date"
+
+            onFocus= {
+                (e)=> e.target.showPicker && e.target.showPicker()
+            }
+
+            value= {
+                currentDate.toISOString().split("T")[0]
+            }
+
+            onChange= {
+                handleDateChange
+            }
+
+            className="p-2 text-sm rounded-md outline-none cursor-pointer bg-dark text-light-text focus:ring-2 focus:ring-accent-green"
+
+            style= {
+                    {
+                    minWidth: "180px"
+                }
+            }
+
+            /> <button onClick= {
+                ()=> setShowPicker(false)
+            }
+
+            className="px-3 py-1 text-xs font-semibold rounded-md bg-accent-green text-dark hover:bg-accent-green-glow"
+            > Close </button> </div>)
+    }
+
+        {
+        /* Week Dates */
+    }
+
+    <div className="flex gap-3 date-selection-wrapper" > {
+        weekDates.map((day, index)=> {
+                const isActive=day.toDateString()===currentDate.toDateString();
+
+                return (<div key= {
+                        index
+                    }
+
+                    className= {
+                        `text-center cursor-pointer day-wrapper transition-all duration-200 $ {
+                            isActive ? "active-day" : ""
+                        }
+
+                        `
+                    }
+
+                    onClick= {
+                        ()=> handleDayClick(day)
+                    }
+
+                    onMouseDown= {
+                        handleMouseDown
+                    }
+
+                    onMouseUp= {
+                        handleMouseUp
+                    }
+
+                    onMouseLeave= {
+                        handleMouseLeave
+                    }
+
+                    onTouchStart= {
+                        handleMouseDown
+                    }
+
+                    onTouchEnd= {
+                        handleMouseUp
+                    }
+
+                    > <h2 className="week-name" > {
+                        days[day.getDay()]
+                    }
+
+                    </h2> <div className="week-date" > {
+                        day.getDate()
+                    }
+
+                    </div> </div>);
+            })
+    }
+
+    </div> </div>);
+}
+
+YOU CAN UPDATE THE JSON ALSO TO ENRICH YOUR DATA OF CODE AND LOGIC MATCH.JSON {
+    "Football": [ {
+
+        "league": "Champions League",
+            "leagueLogo": "leagueLogo",
+            "status": "Ongoing",
+            "date": "2025-11-03; 14:00:00",
+            "prediction": "Over 3.5",
+            "home": {
+            "team": "PSG",
+                "logo": "psg"
+        }
+
+        ,
+        "away": {
+            "team": "Real Madrid",
+                "logo": "madrid"
+        }
+
+        ,
+        "score": {
+            "home": 3,
+                "away": 2
+        }
+    }
+
+    ,
+    {
+
+    "league": "Premier League",
+        "leagueLogo": "leagueLogo",
+        "status": "Upcoming",
+        "date": "2025-11-23; 13:20:00",
+        "prediction": "Over 2.5",
+        "home": {
+        "team": "FC Barcelona",
+            "logo": "psg"
+    }
+
+    ,
+    "away": {
+        "team": "AC Milan",
+            "logo": "madrid"
+    }
+
+    ,
+    "score": {
+        "home": "-",
+            "away": "-"
+    }
+}
+
+]
+}
+
+
+SO;
+ALL WILL BE IN THE MAIN.JSX import React from 'react'
+import Profile from '../Components/Profile'
+import DateSelection from '../Components/DateSelection'
+import LiveMatchSwiper from '../Components/LiveMatchSwiper'
+
+export default function Main() {
+    return (<div className="main-container" > <Profile elements= {
+            [ <button className="relative notification-bell-icon" key="search" > <svg xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+
+            strokeWidth= {
+                2
+            }
+
+            stroke="currentColor"
+            className="w-6 h-6 profile-elements"
+            > <path strokeLinecap="round"
+            strokeLinejoin="round"
+            d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"
+            /> </svg> </button>]
+        }
+
+        /> <DateSelection /> <div className="mx-5 main-body-wraper" > <div className="more-details" > <div className="top-events" >Live Match</div> <div className="view-all" onClick= {
+            ()=> navigate("/Main")
+        }
+
+        > View All </div> </div> <LiveMatchSwiper /> </div> </div>)
+}
+
+DO'NOT WRITE ANY CSS JUST DO AS I ORDED YOU TO DO. READ MY INSTRUCTION PERFECTLY AND UNDERSTAND.
